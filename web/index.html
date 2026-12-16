@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>星火游戏厅</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 15 15" width="42" height="42" shape-rendering="crispEdges"><path fill="#ff6649" d="M6 0h3v3h2v2h4v3h-2v2h-2v4H9v-1H6v1H3v-4H1V8H0V5h4V3h2Z"/><path fill="#ffda64" d="M7 2h1v3h2v1h3v1h-2v2H9v2H6V9H4V7H2V6h3V5h2Z"/><path fill="#101323" d="M6 6h1v2H6zm3 0h1v2H9z"/></svg>星火游戏厅 <span class="mono">STAR ARCADE</span></div><div id="tools"><button id="audio"></button><button id="pause">Ⅱ　暂停 <kbd>P</kbd></button><button id="cheat">✦　金手指 <kbd>C</kbd></button><button id="exit">选游戏 <kbd>Esc</kbd></button></div></header>
+<div id="library"><section id="feature"><div class="screen"><canvas id="poster" width="384" height="216"></canvas></div><div class="details"><div id="badge"></div><h1></h1><p id="desc"></p><div class="row"><strong>✦　金手指</strong><span>只对本款生效</span></div><div class="toggles" id="opts"></div><button id="start">▶　开始游戏　<kbd>Enter</kbd></button></div></section>
+<section id="cabinet"><div class="row"><b>选择卡带</b><span class="mono">14 IN 1</span></div><div id="list"></div><aside>↑ ↓ ← →　选择　　↵　开始　　C　金手指</aside></section></div>
+<section id="play" hidden><div class="screen"><canvas id="game" width="384" height="216"></canvas></div><footer><b id="title"></b><div id="keys"></div></footer></section>
+</main><div id="shade" hidden><div id="panel"><div class="row"><span id="sub" class="mono"></span><span id="number" class="mono"></span></div><h2></h2><p id="info"></p><div id="settings" class="toggles"></div><div id="choices"></div></div></div>
+<script src="data.js"></script><script src="art.js"></script><script src="engine.js"></script><script src="platform.js"></script><script src="streets.js"></script><script src="tiles.js"></script><script src="travel.js"></script><script src="main.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+StarArcade - 2026-12-16 arcade additions
+
+24 arcade games selected from repositories supplied by the user.
+Game and BIOS bytes are unchanged. PNGs are captures from the packaged cores.
+Public repository availability is not a redistribution license. Game copyrights remain with their respective owners; no commercial distribution permission has been verified.
+
+Game files:
+https://github.com/incstring/Fba-shuffle-v2.4.0/tree/e2f5278ea30998b4e4093bd2942ebfcf5c0efcfa/roms
+
+Each line: file | SHA-1 | core | snapshot round trip on macOS
+dino.zip | 0724B8386AC4B0039E9283DCA92D77529DFC311B | FBNeo | passed
+kof2000.zip | 6AA3C399E9A65D666AAA131E7BAB69F7CA1D9B6C | FBNeo | passed
+kof2001.zip | FF18D9C226B2E71108BE91A304A5FABBA607CA93 | FBNeo | passed
+kof2002.zip | 65E8300128E88B7104D99E5C505C66718D1A549C | FBNeo | passed
+kof97.zip | 761FFC246E0D94B1D39B07CBF3DC4CD54EC30CDC | FBNeo | passed
+kof98.zip | 70B0D557404F570812F98EB6CA8EEB84AA317B3B | FBNeo | passed
+kof99.zip | 96AF873CA0AA0DE5677EE13B734D6391DDE1782B | FBNeo | passed
+kov.zip | DF9A0939D874FFE4FA67C7EEF1C92D941D6C538E | FBNeo | passed
+kov2.zip | D20CDE27463DA6F97A4C2B7E40B15497F17AB6D3 | FBNeo | passed
+kov2nl.zip | B65B3C6DF9936F3E3DD0FA085DE4A95FEC54A906 | FBNeo | passed
+kov2p.zip | 5876AAFF0C20BB2F884ECAFD667AE5B42F84E4A9 | FBNeo | passed
+kovplus.zip | 9779A690D0EF83E54006CE1408F361B60BE59EF6 | FBNeo | passed
+kovsh.zip | DB8F662C03CE57D0D18CF34F1DBE620E8169D002 | FBNeo | passed
+kovshp.zip | 97B5CD756AA4131906A8DB533846BE041667143B | FBNeo | passed
+kovytzy.zip | 69A85AD9ECA09085ED8E6E1472EDBC3691C3BE49 | FBNeo | passed
+mslug.zip | B613F572E8D3CF252FD7A025E71FFD33F8207425 | FBNeo | passed
+mslug2.zip | 4F229F875D88C83228635A2FC8F3BC85598E963F | FBNeo | passed
+mslug3.zip | C27A3055426D3559DAE6A98032886A3E512CAA0C | FBNeo | passed
+mslug4.zip | A8E22A9E29770BDF33367A9D40B09F7C206D9964 | FBNeo | passed
+mslug5.zip | 9969AF23709CCCF20AD1AA44F1F5C9A06F12DEBE | FBNeo | passed
+mslugx.zip | BA131B4768255D04FB0F8222C9E1B8162F8624A5 | FBNeo | passed
+neobombe.zip | 2E6FB3CD72C94F771B663665AF509FDFA68309D5 | FBNeo | passed
+punisher.zip | 73A6738DA2FE37173BEFFD8323D108DBEF281F08 | FBNeo | passed
+sfiii3.zip | 569C6A550E450CE996D2E5B8C1C64D37BA51F515 | MAME 2003-Plus | passed
+
+BIOS files:
+neogeo.zip: incstring/Fba-shuffle-v2.4.0 at e2f5278ea30998b4e4093bd2942ebfcf5c0efcfa, roms/neogeo.zip
+pgm.zip: yize8888/childhood-arcade at 95b6f400508e528a0796525bc767791412614a46, data/bios/arcade/pgm.zip
+
+Excluded: kovassg.zip. Its program ROM CRC ac633e43 does not match the current FBNeo kovshxas requirement 3b7b627f.
+
+Other supplied repositories:
+mirrank/doc at 7c314a60b9513228fe0e50cbdc618cecd04cf502: README with third-party cloud links; no game binaries in the repository.
+cortalo/xperia-play-library at 4c2012eca990491141916400ec371dd2c2c4a4f8: game descriptions and images; no game binaries.
+lihangyun/retro-emu at 8d4ceea21ac7a6c58d2e676e63593d51b4d2fd41: paddle-demo.gb is already listed in assets/online.json.
+
+Validation: macOS packaged cores, 6000 frames per selected game, changing frames, audio, a fresh load and saved state restoration with identical subsequent output. This is a startup and state test, not a full playthrough. Windows runtime has not been retested for these additions.

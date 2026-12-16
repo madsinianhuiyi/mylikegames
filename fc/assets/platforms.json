@@ -1,0 +1,843 @@
+[
+  {
+    "system": "sfc",
+    "title": "记忆翻牌",
+    "file": "retro/memory.sfc",
+    "cover": "retro/memory-cover.png",
+    "preview": "retro/memory-play.png",
+    "genre": "益智",
+    "players": 1,
+    "version": "",
+    "names": [
+      "Memory Game",
+      "ji yi fan pai",
+      "jyfp",
+      "自制游戏",
+      "homebrew",
+      "SNES"
+    ],
+    "digest": "329BA2CFC0D0984373963C6FE051EE7F6D2D365F"
+  },
+  {
+    "system": "sfc",
+    "title": "无名地牢",
+    "file": "retro/unnamed.sfc",
+    "cover": "retro/unnamed-cover.png",
+    "preview": "retro/unnamed-play.png",
+    "genre": "冒险",
+    "players": 1,
+    "version": "技术试玩",
+    "names": [
+      "Unnamed SNES",
+      "wu ming di lao",
+      "wmdl",
+      "自制游戏",
+      "homebrew",
+      "SNES"
+    ],
+    "digest": "5BA63F5842B3D65C10D64521D8C7A4A728D00290"
+  },
+  {
+    "system": "gba",
+    "title": "弹幕挑战",
+    "file": "retro/bullet.gba",
+    "cover": "retro/bullet-cover.png",
+    "preview": "retro/bullet-play.png",
+    "genre": "射击",
+    "players": 1,
+    "version": "",
+    "names": [
+      "BulletGBA",
+      "dan mu tiao zhan",
+      "dmtz",
+      "自制游戏",
+      "homebrew",
+      "Game Boy Advance"
+    ],
+    "digest": "B52F5461C1E2C5DF6821176CB7E85EB3534E0C11"
+  },
+  {
+    "system": "md",
+    "title": "方块对决",
+    "file": "retro/battle-4tris.md",
+    "cover": "retro/battle-4tris-cover.png",
+    "preview": "retro/battle-4tris-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Battle 4Tris",
+      "fang kuai dui jue",
+      "fkdj",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "B96E6051BC6689E648C1B17123BF614294377ADD"
+  },
+  {
+    "system": "md",
+    "title": "贪吃蛇竞技场",
+    "file": "retro/snake.md",
+    "cover": "retro/snake-cover.png",
+    "preview": "retro/snake-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Snake Arena",
+      "tan chi she jing ji chang",
+      "tcsjjc",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "DE17D08D81B0D35B151E421DAB675A2EC2FDE9B5"
+  },
+  {
+    "system": "md",
+    "title": "坦克竞技场",
+    "file": "retro/tank-battle.md",
+    "cover": "retro/tank-battle-cover.png",
+    "preview": "retro/tank-battle-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Tank Battle",
+      "tan ke jing ji chang",
+      "tkjjc",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "04A48580D2008410087E875865D6BC0E8FCF2C1D"
+  },
+  {
+    "system": "md",
+    "title": "太空突围",
+    "file": "retro/space-shooter.md",
+    "cover": "retro/space-shooter-cover.png",
+    "preview": "retro/space-shooter-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Space Shooter",
+      "tai kong tu wei",
+      "tktw",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "DD7F200C5975E2F7233BB5B9AD7B86E4D47A3D97"
+  },
+  {
+    "system": "md",
+    "title": "双拍对决",
+    "file": "retro/pong.md",
+    "cover": "retro/pong-cover.png",
+    "preview": "retro/pong-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Pong",
+      "shuang pai dui jue",
+      "spdj",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "CD517890B17D44CC39E22C3D88CFF63DF80D8BCC"
+  },
+  {
+    "system": "md",
+    "title": "彩砖弹球",
+    "file": "retro/breakout.md",
+    "cover": "retro/breakout-cover.png",
+    "preview": "retro/breakout-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Breakout",
+      "cai zhuan tan qiu",
+      "cztq",
+      "自制游戏",
+      "homebrew",
+      "Mega Drive"
+    ],
+    "digest": "B450B0468B740F379A170629FF08E3A6838785E2"
+  },
+  {
+    "system": "arcade",
+    "title": "接星星",
+    "file": "retro/starfall.zip",
+    "cover": "retro/invaders-cover.png",
+    "preview": "retro/invaders-play.png",
+    "genre": "动作",
+    "players": 1,
+    "version": "原创",
+    "names": [
+      "Starfall",
+      "jie xing xing",
+      "jxx",
+      "Arcade",
+      "原创游戏"
+    ],
+    "digest": "E54E1A88EDEBB320E65CA3DC09391FE915FE364A",
+    "driver": "invaders.zip"
+  },
+  {
+    "system": "ps1",
+    "title": "方块擂台",
+    "file": "retro/tetrade.psx",
+    "cover": "retro/tetrade-cover.png",
+    "preview": "retro/tetrade-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "",
+    "names": [
+      "Tetrade",
+      "fang kuai lei tai",
+      "fklt",
+      "自制游戏",
+      "homebrew",
+      "PlayStation"
+    ],
+    "digest": "964E7AAC07834A77379B0250A33856EA7D9C660A"
+  },
+  {
+    "system": "arcade",
+    "title": "恐龙快打",
+    "file": "arcade/dino.zip",
+    "driver": "dino.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/dino-cover.png",
+    "preview": "arcade/dino-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Cadillacs and Dinosaurs",
+      "凯迪拉克与恐龙",
+      "恐龍快打",
+      "konglongkuaida",
+      "卡普空",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "0724B8386AC4B0039E9283DCA92D77529DFC311B"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 2000",
+    "file": "arcade/kof2000.zip",
+    "driver": "kof2000.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof2000-cover.png",
+    "preview": "arcade/kof2000-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters 2000",
+      "拳皇00",
+      "拳皇2000",
+      "拳王2000",
+      "格斗之王2000",
+      "格鬥天王2000",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "6AA3C399E9A65D666AAA131E7BAB69F7CA1D9B6C"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 2001",
+    "file": "arcade/kof2001.zip",
+    "driver": "kof2001.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof2001-cover.png",
+    "preview": "arcade/kof2001-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters 2001",
+      "拳皇01",
+      "拳皇2001",
+      "拳王2001",
+      "格斗之王2001",
+      "格鬥天王2001",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "FF18D9C226B2E71108BE91A304A5FABBA607CA93"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 2002",
+    "file": "arcade/kof2002.zip",
+    "driver": "kof2002.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof2002-cover.png",
+    "preview": "arcade/kof2002-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters 2002",
+      "拳皇02",
+      "格斗之王2002",
+      "拳王2002",
+      "拳皇2002",
+      "格鬥天王2002",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "65E8300128E88B7104D99E5C505C66718D1A549C"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 97",
+    "file": "arcade/kof97.zip",
+    "driver": "kof97.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof97-cover.png",
+    "preview": "arcade/kof97-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '97",
+      "拳皇1997",
+      "格斗之王97",
+      "拳王97",
+      "格鬥天王97",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "761FFC246E0D94B1D39B07CBF3DC4CD54EC30CDC"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 98",
+    "file": "arcade/kof98.zip",
+    "driver": "kof98.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof98-cover.png",
+    "preview": "arcade/kof98-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '98 - The Slugfest - King of Fighters '98 / Dream Match Never Ends",
+      "拳皇1998",
+      "格斗之王98",
+      "拳王98",
+      "格鬥天王98",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "70B0D557404F570812F98EB6CA8EEB84AA317B3B"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 99",
+    "file": "arcade/kof99.zip",
+    "driver": "kof99.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof99-cover.png",
+    "preview": "arcade/kof99-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '99 - Millennium Battle",
+      "格斗之王99",
+      "拳皇1999",
+      "拳王99",
+      "格鬥天王99",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "96AF873CA0AA0DE5677EE13B734D6391DDE1782B"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪",
+    "file": "arcade/kov.zip",
+    "driver": "kov.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kov-cover.png",
+    "preview": "arcade/kov-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of Valour - Sangoku Senki",
+      "三国战记",
+      "三国战纪1",
+      "三國戰紀",
+      "sanguozhanji",
+      "sgzj",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "DF9A0939D874FFE4FA67C7EEF1C92D941D6C538E"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 2",
+    "file": "arcade/kov2.zip",
+    "driver": "kov2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kov2-cover.png",
+    "preview": "arcade/kov2-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of Valour 2 / Sanguo Zhan Ji 2 / Sangoku Senki 2",
+      "三国战记2",
+      "三國戰紀",
+      "sgzj",
+      "sanguozhanji",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "D20CDE27463DA6F97A4C2B7E40B15497F17AB6D3"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 2 · 盖世英雄",
+    "file": "arcade/kov2nl.zip",
+    "driver": "kov2nl.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/kov2nl-cover.png",
+    "preview": "arcade/kov2nl-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机改版",
+    "names": [
+      "Knights of Valour 2 New Legend / Sanguo Zhan Ji 2 Hengsao Qian Jun",
+      "三国战记2",
+      "三國戰紀",
+      "横扫千军",
+      "盖世英雄",
+      "sgzj",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "B65B3C6DF9936F3E3DD0FA085DE4A95FEC54A906"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 2 · 群雄争霸",
+    "file": "arcade/kov2p.zip",
+    "driver": "kov2p.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kov2p-cover.png",
+    "preview": "arcade/kov2p-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of Valour 2 Plus - Nine Dragons / Sanguo Zhan Ji 2 Qunxiong Zhengba / Sanguo Zhan Ji 2 Feilong Zai Tian / Sangoku Senki Busyou Souha",
+      "三国战记2",
+      "飞龙在天",
+      "三國戰紀",
+      "sgzj",
+      "sanguozhanji",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "5876AAFF0C20BB2F884ECAFD667AE5B42F84E4A9"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 · 正宗 Plus",
+    "file": "arcade/kovplus.zip",
+    "driver": "kovplus.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kovplus-cover.png",
+    "preview": "arcade/kovplus-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of Valour Plus - Sangoku Senki Plus",
+      "三国战记",
+      "三国战纪加强版",
+      "三國戰紀",
+      "sgzj",
+      "sanguozhanji",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "9779A690D0EF83E54006CE1408F361B60BE59EF6"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 · 风云再起",
+    "file": "arcade/kovsh.zip",
+    "driver": "kovsh.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kovsh-cover.png",
+    "preview": "arcade/kovsh-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of Valour Super Heroes / Sanguo Zhan Ji Fengyun Zaiqi / Sangoku Senki Super Heroes",
+      "三国战记",
+      "风云再起",
+      "三國戰紀",
+      "sgzj",
+      "sanguozhanji",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "DB8F662C03CE57D0D18CF34F1DBE620E8169D002"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 · 乱世枭雄",
+    "file": "arcade/kovshp.zip",
+    "driver": "kovshp.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kovshp-cover.png",
+    "preview": "arcade/kovshp-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机改版",
+    "names": [
+      "Knights of Valour Super Heroes Plus / San Guo Zhan Ji - Luan Shi Xiao Xiong",
+      "三国战记",
+      "三國戰紀",
+      "乱世枭雄",
+      "sgzj",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "97B5CD756AA4131906A8DB533846BE041667143B"
+  },
+  {
+    "system": "arcade",
+    "title": "三国战纪 · 一统中原",
+    "file": "arcade/kovytzy.zip",
+    "driver": "kovytzy.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/pgm.zip": "2B61F36B22933F3BEC237818ECC959EFB016D652"
+    },
+    "cover": "arcade/kovytzy-cover.png",
+    "preview": "arcade/kovytzy-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机改版",
+    "names": [
+      "Knights of Valour Super Heroes / San Guo Zhan Ji - Yi Tong Zhong Yuan / Sangoku Senki Super Heroes",
+      "三国战记",
+      "三國戰紀",
+      "一统中原",
+      "sgzj",
+      "IGS",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "69A85AD9ECA09085ED8E6E1472EDBC3691C3BE49"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头",
+    "file": "arcade/mslug.zip",
+    "driver": "mslug.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslug-cover.png",
+    "preview": "arcade/mslug-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug - Super Vehicle-001",
+      "合金弹头1",
+      "合金彈頭",
+      "越南大战",
+      "Metal Slug 1",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "B613F572E8D3CF252FD7A025E71FFD33F8207425"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头 2",
+    "file": "arcade/mslug2.zip",
+    "driver": "mslug2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslug2-cover.png",
+    "preview": "arcade/mslug2-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug 2 - Super Vehicle-001-II",
+      "越南大战2",
+      "合金彈頭2",
+      "合金彈頭",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "4F229F875D88C83228635A2FC8F3BC85598E963F"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头 3",
+    "file": "arcade/mslug3.zip",
+    "driver": "mslug3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslug3-cover.png",
+    "preview": "arcade/mslug3-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug 3",
+      "越南大战3",
+      "合金彈頭3",
+      "合金彈頭",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "C27A3055426D3559DAE6A98032886A3E512CAA0C"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头 4",
+    "file": "arcade/mslug4.zip",
+    "driver": "mslug4.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslug4-cover.png",
+    "preview": "arcade/mslug4-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug 4",
+      "越南大战4",
+      "合金彈頭4",
+      "合金彈頭",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "A8E22A9E29770BDF33367A9D40B09F7C206D9964"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头 5",
+    "file": "arcade/mslug5.zip",
+    "driver": "mslug5.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslug5-cover.png",
+    "preview": "arcade/mslug5-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug 5",
+      "越南大战5",
+      "合金彈頭5",
+      "合金彈頭",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "9969AF23709CCCF20AD1AA44F1F5C9A06F12DEBE"
+  },
+  {
+    "system": "arcade",
+    "title": "合金弹头 X",
+    "file": "arcade/mslugx.zip",
+    "driver": "mslugx.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mslugx-cover.png",
+    "preview": "arcade/mslugx-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Metal Slug X - Super Vehicle-001",
+      "越南大战X",
+      "合金彈頭X",
+      "合金彈頭",
+      "hjdt",
+      "hejindantou",
+      "SNK",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "BA131B4768255D04FB0F8222C9E1B8162F8624A5"
+  },
+  {
+    "system": "arcade",
+    "title": "Neo 炸弹人",
+    "file": "arcade/neobombe.zip",
+    "driver": "neobombe.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/neobombe-cover.png",
+    "preview": "arcade/neobombe-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Neo Bomberman",
+      "机皇炸弹人",
+      "炸弹人Neo",
+      "哈德森",
+      "Neo Bomberman",
+      "Neo爆弹人",
+      "Hudson",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "2E6FB3CD72C94F771B663665AF509FDFA68309D5"
+  },
+  {
+    "system": "arcade",
+    "title": "惩罚者",
+    "file": "arcade/punisher.zip",
+    "driver": "punisher.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/punisher-cover.png",
+    "preview": "arcade/punisher-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The Punisher",
+      "制裁者",
+      "惩罚者",
+      "懲罰者",
+      "卡普空",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "73A6738DA2FE37173BEFFD8323D108DBEF281F08"
+  },
+  {
+    "system": "arcade",
+    "title": "街头霸王Ⅲ · 三度冲击",
+    "file": "arcade/sfiii3.zip",
+    "driver": "sfiii3.zip",
+    "fbneo": false,
+    "dependencies": {},
+    "cover": "arcade/sfiii3-cover.png",
+    "preview": "arcade/sfiii3-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Street Fighter III 3rd Strike: Fight for the Future",
+      "街霸3",
+      "街头霸王3",
+      "街霸33",
+      "三度打击",
+      "街霸三代",
+      "3rd Strike",
+      "卡普空",
+      "本次街机新增",
+      "GitHub FBA Shuffle"
+    ],
+    "digest": "569C6A550E450CE996D2E5B8C1C64D37BA51F515"
+  }
+]

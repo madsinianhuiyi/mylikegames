@@ -1,0 +1,248 @@
+FCEUmm · GPL 2.0
+https://github.com/libretro/libretro-fceumm/tree/fb919fb6fa881aaa6279b765d480220579e5c606
+
+Rainfall · bbossa · CC0 1.0
+https://github.com/bbossa/rainfall_nes
+
+NES cheats & fingerprints · libretro-database / No-Intro · CC BY-SA 4.0
+Selected codes with Chinese descriptions and game-version mapping, adapted under CC BY-SA 4.0.
+https://github.com/libretro/libretro-database/tree/78e7c2022fae3416dd02092ebe3c8b317f389998
+metadat/no-intro/Nintendo - Nintendo Entertainment System.dat
+cht/Nintendo - Nintendo Entertainment System/Adventure Island (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Adventure Island 3 (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Adventure Island II (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Bomber Man (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Bomberman (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Bomberman II (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Chip 'n Dale - Rescue Rangers (USA, Europe) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Chip 'n Dale - Rescue Rangers 2 (USA, Europe) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Chip to Dale no Daisakusen (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Chip to Dale no Daisakusen 2 (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Darkwing Duck (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Darkwing Duck (USA, Europe) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Destiny of an Emperor (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Destiny of an Emperor (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Jackal (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Jackal (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Lode Runner (USA, Japan) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Metal Max (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Nekketsu! Street Basket - Ganbare Dunk Heroes (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Rainbow Islands (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Rainbow Islands - The Story of Bubble Bobble 2 (Japan) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/River City Ransom (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/River City Ransom (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Rush'n Attack (USA, Europe) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Snow Brothers (USA).cht
+cht/Nintendo - Nintendo Entertainment System/Snow Brothers (USA, Europe) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Takahashi Meijin no Bouken-jima (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Takahashi Meijin no Bouken-jima II (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Teenage Mutant Ninja Turtles (Japan).cht
+cht/Nintendo - Nintendo Entertainment System/Teenage Mutant Ninja Turtles (USA, Italy, Japan) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Teenage Mutant Ninja Turtles II - The Arcade Game (USA, Australia) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Teenage Mutant Ninja Turtles III - The Manhattan Project (USA) (Game Genie).cht
+cht/Nintendo - Nintendo Entertainment System/Tenchi o Kurau II - Shokatsu Koumei Den (Japan).cht
+
+User-provided FC/NES cartridge files and images
+Copied locally from nesRoms-main/roms and nesRoms-main/img for this offline application.
+Game title/image index: tomiaa12/blog, src/zh/pages/components/game.ts, commit 1c5a3b5757901edad7e614766dd46aae86cc84d4.
+The repository's MIT code license does not grant rights to the included game cartridges or screenshots. Their respective rights remain with the original owners.
+Additional user-provided cartridges and covers from nes-arcade-master/public. The nes- image IDs match the supplied filenames. Previews and replacement covers were captured locally with FCEUmm.
+
+Homebrew FC/NES cartridges
+The following titles are distributed as unmodified ROMs. Chinese titles and search terms are local catalogue labels. Each pair of images is captured from the corresponding game using FCEUmm. The original credits, rights and license terms apply to each game and its images. See Homebrew-Notices.txt for the full notices.
+Non-commercial use only for titles marked NC. Keep ND titles unchanged.
+
+库博大冒险 · KUBO · CC BY 4.0
+Seiji (2018)
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/kubo.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/kubo.LICENSE.txt
+
+巨山救援 · Mega Mountain · CC BY-SA 4.0
+Original game by @sylviefluff. NES port © 2018 Adrian Makes Games. Music and Pently by Damian Yerrick (@PinoBatch).
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/megamountain.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/megamountain.LICENSE.txt
+
+果冻消消乐2 · Melojellos 2 · CC BY-SA 4.0
+© 2019 Adrian Makes Games. Additional music and artwork credits on the title screen.
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/melojellos2.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/melojellos2.LICENSE.txt
+
+沙漠高尔夫 · NESert Golfing · CC BY 4.0
+Brad Smith, version 1.2. Based on Desert Golfing by Justin Smith.
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/nesert-golfing.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/nesert-golfing.LICENSE.txt
+
+机械忍者攀登 · Robo-Ninja Climb · CC BY-NC-ND 3.0
+© 2017 Nathan Tolbert, Bite the Chili Productions. Character by Chris Hildenbrand. Computer font by WhoaMan.
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/robo-ninja-climb.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/robo-ninja-climb.LICENSE.txt
+
+星际竞速 · Spacey McRacey · CC BY-NC-ND 3.0
+© 2017 Nathan Tolbert, Bite the Chili Productions.
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/spacey-mcracey.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/spacey-mcracey.LICENSE.txt
+
+自制游戏大乱斗 · Super Homebrew War · CC BY-NC-ND 3.0
+Nathan Tolbert, Bite the Chili Productions. Additional credits in game.
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/nes-open-db/super-homebrew-war.nes
+https://github.com/lucaszhongsj/fcgame/blob/cd86827df7a00e001c2876a0eec33a39785a7887/roms/licenses/super-homebrew-war.LICENSE.txt
+
+雪莉的魔靴 · Bootèe · CC BY-NC-SA 3.0
+© 2018 The Mojon Twins. Powered by MT Engine MK1 NES, NESlib by Shiru. Music by Davidian.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/bootee.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/bootee.txt
+
+女神雪莉 · Cheril the Goddess · CC BY-NC-SA 3.0
+© 2017 The Mojon Twins. Powered by MT Engine MK1 NES. na_th_an, Davidian, Anjuel and Shiru.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/cheril-the-goddess.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/cheril-the-goddess.txt
+
+记忆翻牌屋 · Concentration Room · GPL-3.0-or-later with iNES redistribution exception
+© 2010 Damian Yerrick. Exact iNES copy, version 0.02a.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/croom.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/croom.txt
+
+星星收集者 · Driar · CC BY-NC 3.0
+© 2012 David Eriksson and Stefan Adolfsson.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/driar.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/driar.txt
+
+云端下落 · Falling · MIT
+© 2018 tragicmuffin (Jesse Williams).
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/falling.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/falling.txt
+
+极速方程式 · F-FF · MIT
+© 2018 Pubby.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/fff.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/fff.txt
+
+月球防线 · Lunar Limit · MIT
+© 2017 Pubby.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/lunarlimit.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/lunarlimit.txt
+
+雪莉的噩梦 · Miedow · CC BY-NC-SA 3.0
+© 2018 The Mojon Twins. na_th_an, Davidian, Anjuel and Zemman. Powered by NESlib by Shiru.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/miedow.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/miedow.txt
+
+沙漠巴士 · NESertBus · CC BY-SA 4.0
+© 2017 Thomas Woods (Redslash12).
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/nesertbus.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/nesertbus.txt
+
+拉尔夫4 · Ralph 4 · MIT
+© 2016 pubby. Music by MovieMovies1.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/ralph4.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/ralph4.txt
+
+机器人找猫咪 · Robot Finds Kitten · zlib
+© 2014, 2017 Damian Yerrick. Based on the original by Leonard Richardson.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/robotfindskitten.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/robotfindskitten.txt
+
+星际突围 · Star Evil · MIT
+© 2018 Pubby.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/starevil.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/starevil.txt
+
+超级平台对决 · Super Tilt Bro · WTFPL-2.0
+Sylvain Gadrat (sgadrat). Additional credits in game.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/super-tilt-bro.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/super-tilt-bro.txt
+
+超级乌沃尔 · Super Uwol · CC BY-NC-SA 3.0
+© The Mojon Twins. Powered by NESLIB by Shiru. Anjuel, na_th_an, Davidian and Zemman.
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/superuwol.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/superuwol.txt
+
+家具争夺战 · RHDE Furniture Fight · GNU All-Permissive variant
+Damian Yerrick, v0.07.
+https://github.com/pinobatch/rhde-nes/releases/download/v0.07/rhde.nes
+https://github.com/pinobatch/rhde-nes/blob/v0.07/README.md
+
+手速大挑战 · MashyMashy · MIT
+© 2016 mitch3b.
+https://github.com/mitch3b/MashyMashy/blob/47717930a036a4207e9a6816b4c1a1475dbd230b/RomRelease/MashyMashy.nes
+https://github.com/mitch3b/MashyMashy/blob/47717930a036a4207e9a6816b4c1a1475dbd230b/LICENSE
+
+小镇保卫战 · Thwaite · GPL-3.0-or-later
+© 2011–2012 Damian Yerrick, v0.04. Source and license in Thwaite-v0.04-source.zip.
+https://github.com/pinobatch/thwaite-nes/releases/download/v0.04/thwaite.nes
+https://github.com/pinobatch/thwaite-nes/tree/v0.04
+
+云之冒险 · Yun · LGPL-3.0
+The Mojon Twins, Yun v5. Powered by MT MK2 NES. Concept by na_th_an, Anjuel, Zemman and Davidian. Code, music and graphics by na_th_an.
+https://github.com/mojontwins/yun/blob/c226a1b1149df441abfcd6db5a5c6e4b82f48170/mojon-twins--yun-v5.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/yun.txt
+
+头盔中士训练日 · Sgt. Helmet - Training Day · LGPL-3.0
+The Mojon Twins, Sgt. Helmet’s Training Day. Powered by MT Engine MK1 NES v0.1 and NESlib by Shiru. Music by Davidian.
+https://github.com/mojontwins/MK1_NES/blob/ec3fbccda9d8ca93e993568c03ba20d7d1570fb5/examples/01_sgt_helmet_training_day/dev/cart.nes
+https://github.com/retrobrews/nes-games/blob/d20061bf9917e8bb8b947d4dba8c59372f5762a0/sgthelmet.txt
+
+Additional homebrew games · local collection
+Chinese library titles and search aliases were added locally. The images are emulator screenshots.
+This collection contains user-provided works and works limited to non-commercial use. No blanket permission to publish the package is implied.
+
+疯狂巫师 · The Mad Wizard
+Sly Dog Studios / Robert L. Bryant. Built from the user-supplied madwizard-master files with ca65 and ld65 (cc65 V2.19), using POSIX path separators. No separate permission for redistribution verified.
+https://github.com/SlyDogStudios/madwizard
+
+The Mojon Twins · Powered by MT Engine MK1 NES / AGNES · NESlib by Shiru
+Unmodified release files from the user-provided MK1_NES-master/examples folder. Lala Prologue is an unfinished playable prototype.
+作家雪莉 · Cheril the Writer · cheril_the_writer.nes
+切曼大作战 · Che-Man · che-man.nes
+古墓推石阵 · Cadàveriön · cadaverion.nes
+太空特工帕科 · Jet Paco · jet_paco.nes
+拉拉序章 · Lala Prologue · lala_prologue.nes
+极速飞环 · Espitene · espitene.nes
+森林雪莉 · Cheril of the Bosque · cheril_of_the_bosque.nes
+雪莉历险记 · Cheril Perils Classic · cheril_perils_classic.nes
+雪莉的镜像世界 · D'veel'ng · d'veel'ng.nes
+https://github.com/mojontwins/MK1_NES/tree/ec3fbccda9d8ca93e993568c03ba20d7d1570fb5/examples
+Engine under LGPL-3.0, game assets described as donationware. See MK1-examples-source.zip, Homebrew-LGPL-3.0.txt and Homebrew-GPL-3.0.txt.
+
+阿巴波尔骑士重制版 · Sir Ababol Remastered
+The Mojon Twins. Story by anjuel, maribip and zemman. Original music Romanic by MEKOLA. SFX and NESlib by Shiru. Original cover by kendroock.
+https://www.mojontwins.com/juegos_mojonos/sir-ababol-remastered-edition-nes/
+https://www.mojontwins.com/juegos/mojon-twins--sir-ababol-remaster.nes
+
+我想尿尿 · Wo Xiang Niao Niao
+The Mojon Twins. Concept and story by na_th_an, Anjuel, Zemman and Davidian. Code and graphics by na_th_an. Music and SFX by Davidian. Original cover by Anjuel.
+https://www.mojontwins.com/juegos_mojonos/wo-xiang-niao-niao/
+https://www.mojontwins.com/juegos/mojon-twins--wo-xiang-niao-niao--v1.3e.nes
+
+Mojon Twins website releases above are unchanged. Powered by The Mojon Twins and NESlib by Shiru. CC BY-NC-SA 3.0 for non-commercial use, with attribution and share-alike for adaptations.
+https://www.mojontwins.com/licencia-mt/
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+See Homebrew-CC-BY-NC-SA-3.0.txt.
+
+赛博过山车 · Cybercoaster · CC BY 4.0
+Clockwork Cats (2025). Game design, code and graphics by Fizzer. Music and effects by noby. FamiTone2 by Shiru. Unmodified ROM.
+https://github.com/nesdev-org/homebrew-db/tree/7410c2d3e7cebbea4b4c68fd151c76c4aa46791c/entries/cybercoaster
+https://creativecommons.org/licenses/by/4.0/
+See Homebrew-CC-BY-4.0.txt.
+
+安娜的机械迷城 · Annalog · GPL-3.0-or-later
+Matthew D. Steele, music by Matthew D. Steele and Jon Moran. Built with make out/annalog.nes.
+https://github.com/mdsteele/annalog/tree/f4600b7dcd4d4d3e32644e99160b0630956fabf6
+See Annalog-source.zip and Homebrew-GPL-3.0.txt.
+
+密码大师 · Codemaster · GPL-3.0
+Daniel Vukelich. Original Game/ROM/CodeMaster_Main.nes from the author's repository.
+https://github.com/DanielVukelich/Codemaster-NES-homebrew/tree/db5405b2860af7f6238dca13f398c505f4a4529d
+See Codemaster-source.zip and Homebrew-GPL-3.0.txt.
+
+松鼠诺瓦 · Nova the Squirrel · GPL-3.0-or-later code and CC BY-NC-SA 4.0 assets
+NovaSquirrel. Non-commercial use. Built from source and the author's precompressed game data with ca65 and ld65. No changes to game assets.
+https://github.com/NovaSquirrel/NovaTheSquirrel/tree/0ed2ad1775136d3c03ca80c7986e6dc7dff60cff
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+See NovaTheSquirrel-source.zip, Homebrew-CC-BY-NC-SA-4.0.txt and Homebrew-GPL-3.0.txt.
+
+双人爆破小队 · Double Action Blaster Guys · zlib and GPL-3.0-or-later components
+NovaSquirrel. Built with ca65 and ld65 from the author's unmodified source. Damian Yerrick wrote the GPL-3.0-or-later audio modules (music.s, sound.s) and the math and unpacking routines. See DABG-source.zip for all sources and individual notices, Homebrew-GPL-3.0.txt for the GPL and Homebrew-Notices.txt for the zlib notice.
+https://github.com/NovaSquirrel/DABG/tree/4bc2dc812c1216319eb01ce0b2a35344c060e262
+
+NovaSquirrel requests that these two games not be used in AI-assisted projects, public bundles or promotions. Review the author's current README files before any public release.

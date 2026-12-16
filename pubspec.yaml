@@ -1,0 +1,45 @@
+name: star_arcade
+description: 星火游戏厅，离线 FC、SFC、GBA、MD、街机及 PS1 桌面游戏库
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  archive: ^4.7.1
+  code_assets: ^1.0.0
+  crypto: ^3.0.7
+  desktop_drop: ^0.7.0
+  ffi: ^2.1.4
+  file_selector: ^1.1.0
+  hooks: ^1.0.3
+  native_toolchain_c: ^0.17.6
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - native/stararcade.png
+    - assets/discovery.json
+    - assets/online.json
+    - assets/arcade_classics.json
+    - fc/assets/
+    - fc/assets/roms/
+    - fc/assets/img/
+    - fc/assets/previews/
+    - fc/assets/retro/
+    - fc/assets/arcade/
+    - assets/licenses/
+    - path: assets/cores/mac/
+      platforms: [macos]
+    - path: assets/cores/windows/
+      platforms: [windows]

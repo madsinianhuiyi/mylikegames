@@ -1,0 +1,487 @@
+# 厂商或系列品牌|驱动名及附加版本|显示名|类别|Steam 启动 ID（可附 /DLC 页面 ID）|别名
+SNK|mslug|合金弹头|射击|366250|合金弹头1,合金彈頭,越南大战,Metal Slug 1,hjdt,hejindantou
+卡普空|wof wofa wofj wofu wofch|三国志Ⅱ · 赤壁之战|动作|885150|三国志,三国志2,吞食天地2,吞食天地Ⅱ,三国志赤壁之战,三国志2赤壁之战,sanguozhi,三國志
+IGS|orlegend orlegndc orlegnde|西游释厄传|动作|3417140|西游记,西遊記,西遊釋厄傳,西游记释厄传,xiyouji,西游
+IGS|kov kov115|三国战纪|动作||三国战记,三国战纪1,三國戰紀,sanguozhanji,sgzj
+SNK|mslug2|合金弹头 2|射击|366260|越南大战2,合金彈頭2,合金彈頭,hjdt,hejindantou
+SNK|mslugx|合金弹头 X|射击|312610|越南大战X,合金彈頭X,合金彈頭,hjdt,hejindantou
+SNK|mslug3 mslug3n|合金弹头 3|射击|250180|越南大战3,合金彈頭3,合金彈頭,hjdt,hejindantou
+SNK|mslug4|合金弹头 4|射击||越南大战4,合金彈頭4,合金彈頭,hjdt,hejindantou
+SNK|mslug5|合金弹头 5|射击||越南大战5,合金彈頭5,合金彈頭,hjdt,hejindantou
+卡普空|dw dwj|三国志 · 吞食天地|动作|1515950/1556711|三国志1,吞食天地1,三國志,sanguozhi
+IGS|kovplus|三国战纪 · 正宗 Plus|动作|3417140|三国战记,三国战纪加强版,三國戰紀,sgzj,sanguozhanji
+IGS|kovsh kovsh103 kovsh102 kovsh101 kovsh100|三国战纪 · 风云再起|动作|3417140|三国战记,风云再起,三國戰紀,sgzj,sanguozhanji
+IGS|kov2 kov2106 kov2104 kov2103 kov21022 kov2102 kov2101 kov2100|三国战纪 2|动作||三国战记2,三國戰紀,sgzj,sanguozhanji
+IGS|kov2p kov2p204 kov2p203 kov2p202 kov2p200|三国战纪 2 · 群雄争霸|动作|3417140|三国战记2,飞龙在天,三國戰紀,sgzj,sanguozhanji
+IGS|+kovshp|三国战纪 · 乱世枭雄|动作||三国战记,三國戰紀,乱世枭雄,sgzj
+IGS|+kovytzy|三国战纪 · 一统中原|动作||三国战记,三國戰紀,一统中原,sgzj
+IGS|+kovshxas|三国战纪 · 傲世三国|动作||三国战记,三國戰紀,傲世三国,kovassg,sgzj
+IGS|+kov2nl|三国战纪 2 · 盖世英雄|动作||三国战记2,三國戰紀,横扫千军,盖世英雄,sgzj
+Hudson|neobombe|Neo 炸弹人|动作||机皇炸弹人,炸弹人Neo,哈德森,Neo Bomberman,Neo爆弹人
+IGS|olds103t|西游释厄传 Super|动作||西游记,西游记super,西遊記,西游释厄传加强版,西游记加强版
+卡普空|dino dinoj dinou|恐龙快打|动作||凯迪拉克与恐龙,恐龍快打,konglongkuaida
+卡普空|captcomm captcomj captcomu|名将|动作|885150|突击队长,名將,mingjiang
+卡普空|knights knightsj knightsu|圆桌骑士|动作|885150|圆桌武士,圓桌騎士
+卡普空|ffight ffightj ffightu|快打旋风|动作|885150|街头快打,快打旋風
+卡普空|punisher punishrj punishru|惩罚者|动作|2634890|制裁者,惩罚者,懲罰者
+卡普空|kod kodj kodu|龙王战士|动作|885150|龙王,龙之王
+卡普空|armwar|装甲勇士|动作|885150|装甲战士,机甲战士
+卡普空|batcir|战斗回路|动作|885150|战斗环路
+卡普空|ddtod|龙与地下城 · 毁灭之塔|动作|229480|龙与地下城1,毁灭之塔
+卡普空|ddsom ddsomj ddsoma|龙与地下城 · 暗黑秘影|动作|229480|龙与地下城2,秘影历代记
+IGS|theglad theglad100 theglad101 theglad104|神剑伏魔录|动作|3417140|神剑风云,神劍伏魔錄
+SNK|sengoku3|战国传承 3|动作||战国3
+SNK|kof97 kof97a|拳皇 97|格斗|702120|拳皇1997,格斗之王97,拳王97,格鬥天王97
+SNK|kof98 kof98k kof98n|拳皇 98|格斗|222420|拳皇1998,格斗之王98,拳王98,格鬥天王98
+SNK|kof2002|拳皇 2002|格斗|222440|拳皇02,格斗之王2002,拳王2002,拳皇2002,格鬥天王2002
+卡普空|sf2 sf2j sf2ua|街头霸王Ⅱ|格斗|586200|街霸2,街头霸王2,街霸Ⅱ
+卡普空|sf2ce sf2cej sf2ceua|街头霸王Ⅱ · 冠军版|格斗|586200|街霸2,街霸冠军版,街头霸王2,四大天王
+SNK|samsho2|真侍魂 · 霸王丸地狱变|格斗|999660|侍魂2
+SNK|samsho4|侍魂 4 · 天草降临|格斗|999660|侍魂四
+SNK|garou|饿狼传说 · 狼之印记|格斗|366240|饿狼,狼之烙印
+SNK|lastbld2|月华剑士 2|格斗|702110|月華劍士
+IGS|martmast|形意拳|格斗|3417140|武术大师
+卡普空|1943 1943j|1943 · 中途岛海战|射击|1515950|中途岛,飞机
+卡普空|sonson sonsonj|孙孙|动作|1755910|孙悟空,SonSon
+西武开发|raiden raidena raidenk|雷电|射击|407600|雷电1
+彩京|s1945ii|打击者 1945 II|射击|4123580|彩京1945,打击者1945二代,打击者19452
+彩京|gunbird2|武装飞鸟 2|射击|4123550|彩京,武装飞鸟
+彩京|tengai|战国之刃|射击|4027800|彩京,战国之刃2
+东亚企划|snowbros|雪人兄弟|动作|3107890|雪人兄弟1,雪山兄弟
+卡普空|avsp|异形大战铁血战士|动作||异形对铁血战士,异形大战铁血战士,AVP
+卡普空|gng|魔界村|动作|1515950/1556690|魔界村1,魔界村初代
+卡普空|ghouls mt_gng|大魔界村|动作|1515950/1556709|魔界村2
+卡普空|strider|出击飞龙|动作|1515950/1556710|飞龙,忍者飞龙
+卡普空|strider2|出击飞龙 2|动作||飞龙2
+卡普空|megaman|洛克人 · 威力之战|动作|1755910/1842973|洛克人1,Rockman
+卡普空|megaman2|洛克人 2 · 威力斗士|动作|1755910/1842984|洛克人2,Rockman2
+卡普空|sf1|街头霸王|格斗|586200|街霸,街霸1,街头霸王1,街霸一代
+卡普空|sf2t sf2tj|街头霸王Ⅱ · 极速版|格斗|586200|街霸2,街霸2加速版,街霸2涡轮,Hyper Fighting
+卡普空|ssf2|超级街头霸王Ⅱ · 新的挑战者|格斗|586200|超级街霸2,街霸2
+卡普空|ssf2tb ssf2tba ssf2tbh ssf2tbj ssf2tbj1 ssf2tbr1 ssf2tbu|超级街头霸王Ⅱ · 锦标赛|格斗||街霸2,超级街霸2
+卡普空|ssf2t|超级街头霸王Ⅱ X|格斗|586200|超级街霸2X,街霸2,超级街霸2Turbo
+卡普空|hsf2|终极街头霸王Ⅱ · 周年版|格斗|1685750|街霸2,终极街霸2,街霸15周年
+卡普空|sfa|街头霸王 ZERO|格斗|586200|街霸ZERO,少年街霸,街霸阿尔法,街霸ZERO1
+卡普空|sfa2|街头霸王 ZERO 2|格斗|586200|少年街霸2,街霸ZERO2
+卡普空|sfz2al|街头霸王 ZERO 2 Alpha|格斗||少年街霸2加强版,街霸ZERO2
+卡普空|sfa3|街头霸王 ZERO 3|格斗|586200|少年街霸3,街霸ZERO3
+卡普空|sfiii|街头霸王Ⅲ · 新世代|格斗|586200|街霸3,街头霸王3
+卡普空|sfiii2|街头霸王Ⅲ · 二度冲击|格斗|586200|街霸3,街头霸王3,街霸32,巨人冲击
+卡普空|sfiii3|街头霸王Ⅲ · 三度冲击|格斗|586200|街霸3,街头霸王3,街霸33,三度打击,街霸三代,3rd Strike
+卡普空|sfex|街头霸王 EX|格斗||街霸EX
+卡普空|sfexp|街头霸王 EX Plus|格斗||街霸EX加强版
+卡普空|sfex2|街头霸王 EX 2|格斗||街霸EX2
+卡普空|sfex2p|街头霸王 EX 2 Plus|格斗||街霸EX2加强版
+卡普空|sftm|街头霸王 · 真人电影版|格斗||街霸电影版,街霸真人版
+卡普空|xmcota|X 战警 · 末日之战|格斗|2634890|X战警,X战警磁场原子人,漫威
+卡普空|msh|漫威超级英雄|格斗|2634890|漫画英雄,惊奇超级英雄
+卡普空|xmvsf|X 战警对街头霸王|格斗|2634890|X战警VS街霸,X战警对街霸,漫威
+卡普空|mshvsf|漫威超级英雄对街头霸王|格斗|2634890|漫画英雄对街霸,漫威VS街霸
+卡普空|mvsc|漫威对卡普空 · 超级英雄的碰撞|格斗|2634890|漫画英雄对卡普空,漫威VS卡普空,MVC
+卡普空|jojo|JOJO 的奇妙冒险|格斗||乔乔的奇妙冒险
+卡普空|jojoba|JOJO 的奇妙冒险 · 未来遗产|格斗||乔乔的奇妙冒险,未来的遗产
+卡普空|dstlk|恶魔战士 · 午夜斗士|格斗|1685750|吸血鬼猎人,魔域幽灵,夜行者
+卡普空|nwarr|恶魔战士 · 吸血鬼猎人|格斗|1685750|恶魔战士2,魔域幽灵2
+卡普空|vsav|恶魔战士 · 吸血鬼救世主|格斗|1685750|恶魔战士3,魔域幽灵3
+卡普空|vhunt2|恶魔战士 · 吸血鬼猎人 2|格斗|1685750|魔域幽灵
+卡普空|vsav2|恶魔战士 · 吸血鬼救世主 2|格斗|1685750|魔域幽灵
+卡普空|cybots|装甲勇士 · 全金属狂潮|格斗|1685750|机甲格斗,装甲战士,装甲格斗
+卡普空|redearth|红色地球|格斗|1685750|战争之刃,Warzard
+卡普空|sgemf|口袋战士|格斗|1685750|迷你街霸,超级漫画英雄,Pocket Fighter
+卡普空|spf2t|超级方块战士Ⅱ Turbo|益智|1685750|超级街霸方块,方块街霸,方块战士2
+卡普空|rvschool|私立正义学园|格斗||正义学园,私立正义学院
+卡普空|starglad|星际格斗|格斗||星际角斗士
+卡普空|plsmaswd|星际格斗 2 · 等离子剑|格斗|2400430|星际角斗士2
+卡普空|techromn|超钢战纪|格斗||超钢战记,机甲英雄
+卡普空|ts2|斗神传 2|格斗||斗神传
+卡普空|ffreveng|快打旋风 · 复仇|格斗||街头快打复仇
+卡普空|slammast|摔角霸王|格斗|1755910/1842968|摔跤霸王,摔角大师
+卡普空|ringdest|摔角霸王 2|格斗||摔跤霸王2
+卡普空|3wonders|奇迹三合一|动作|1755910/1842966|三合一,三个奇迹,午夜漫步者,战车,别拉我
+卡普空|msword|魔法剑|动作|1755910/1842979|魔剑
+卡普空|willow|威洛之旅|动作||风云际会,柳树
+卡普空|mtwins|双子奇缘|动作|1515950/1556715|水火双雄,奇迹小子,Chiki Chiki Boys
+卡普空|nemo|梦幻冒险|动作||小尼莫,梦幻勇士
+卡普空|blktiger|黑虎|动作|1755910/1842963|黑龙,黑虎传说
+卡普空|bionicc|生化突击队|动作|1515950/1556707|生化尖兵,希特勒复活,仿生突击队
+卡普空|tigeroad|虎之道|动作|1755910/1842965|虎之路
+卡普空|trojan pc_trjan|斗者的挽歌|动作|1515950/1556705|特洛伊,闘いの挽歌
+卡普空|avengers|必杀无赖拳|动作|1755910/1842975|无赖拳,复仇者
+卡普空|higemaru|海盗船 Higemaru|益智|1515950/1556701|海盗船胡子丸
+卡普空|1942 pc_1942|1942|射击|1515950/1556702|太平洋战争,飞机
+卡普空|1941|1941 · 反击战|射击|1515950/1556713|反击战
+卡普空|1943kai|1943 改 · 中途岛海战|射击|1755910/1842976|1943改
+卡普空|1943mii|1943 · 中途岛海战 Mark II|射击||1943二代
+卡普空|1944|1944 · 循环大师|射击|1515950/1556728|1944轰炸机
+卡普空|19xx|19XX · 命运否决战|射击|1515950/1556725|命运战争
+卡普空|unsquad|战区 88|射击||美国海军,Area88
+卡普空|cawing|美国海军 · 航空母舰|射击|1515950/1556716|战区88二代,航母舰载机
+卡普空|progear|惑星战机|射击|1515950/1556729|普罗基亚之岚,暴风战机
+卡普空|gigawing|超级战机 Giga Wing|射击|1515950/1556727|千兆之翼,银河之翼
+卡普空|mmatrix|火星矩阵|射击||火星战机
+卡普空|varth|威虎战机|射击|1515950/1556719|威虎战机雷暴行动
+卡普空|dimahoo|伟大魔法大作战|射击||大魔法大作战
+卡普空|commando|战场之狼|射击|1515950/1556703|战地之狼
+卡普空|mercs|战场之狼Ⅱ|射击|1515950/1556714|战场之狼2,雇佣兵
+卡普空|forgottn|失落的世界|射击|1515950/1556708|遗忘的世界,双人飞行
+卡普空|vulgus|战机 Vulgus|射击|1515950/1556700|宇宙战机
+卡普空|exedexes|超级浮游要塞|射击|1755910/1842960|Savage Bees,Exed Exes
+卡普空|gunsmoke|荒野大镖客|射击|1755910/1879140|西部枪手,枪烟
+卡普空|lwings|传说之翼|射击|1515950/1556706|神鹰一号
+卡普空|sectionz|Z 区|射击|1515950/1556704|Z战区
+卡普空|sidearms|侧翼战机|射击|1755910/1842962|超动力战机
+卡普空|srumbler|极速战车|射击|1755910/1842961|极速战车,战车风暴
+卡普空|ecofghtr|环保战士|射击|1755910/1842969|生态战士
+卡普空|lastduel|最后的决斗|射击|1755910/1842977|最终决战
+卡普空|leds2011|拉力赛 2011 · LED 风暴|赛车|1755910/1842978|狂暴飞车2011
+卡普空|madgear|疯狂齿轮|赛车||疯狂飞车
+卡普空|f1dream|F1 梦想|赛车||一级方程式
+卡普空|slipstrm|疾风赛车 Slip Stream|赛车||F1赛车
+卡普空|sss|极限滑雪|体育||单板滑雪
+卡普空|csclub|卡普空运动俱乐部|体育|1755910/1842986|卡普空体育俱乐部,超级运动会
+卡普空|cbasebal|卡普空棒球|体育||棒球
+卡普空|dokaben|大饭桶棒球|体育||棒球小子
+卡普空|block|方块方块|益智|1755910/1842980|打砖块,Block Block
+卡普空|pnickj|彩色方块 Pnickies|益智|1755910/1842970|拼图方块
+卡普空|bbros|泡泡枪手|益智||魔法气泡枪,Pang
+卡普空|sbbros|超级泡泡枪手|益智||Super Pang
+卡普空|mpang|强力泡泡枪手|益智||Mighty Pang
+卡普空|pzloop2|旋转珠链 2|益智||祖玛,弹珠链,泡泡龙珠
+卡普空|tgmj|俄罗斯方块 · 大师|益智||俄罗斯方块,Tetris
+卡普空|gulunpa|旋转方块 Gulun.Pa!|益智||旋转拼图
+卡普空|cworld|问答冒险 · 卡普空世界|益智||卡普空世界
+卡普空|cworld2j|问答冒险 · 卡普空世界 2|益智||卡普空世界2
+卡普空|hatena|问答大冒险 2|益智||冒险问答
+卡普空|qad|问答与龙|益智||问答与龙骑士
+卡普空|qndream|七彩梦 · 虹色町的奇迹|益智||七色梦想
+卡普空|qsangoku|问答三国志|益智||三国问答
+卡普空|qtono1|问答 · 殿下的野望|益智||大名的野望
+卡普空|qtono2|问答 · 殿下的野望 2|益智||大名的野望2
+卡普空|choko|雀牌拼图 · 长江|益智||长江麻将
+卡普空|jyangoku|麻将三国志 · 霸王的采配|棋牌||三国麻将
+卡普空|pc_mman3|洛克人 3 · PlayChoice|动作||洛克人3
+卡普空|pc_rrngr|松鼠大战 · PlayChoice|动作||救援突击队
+卡普空|pc_ynoid|Yo! Noid · PlayChoice|动作||假面忍者花丸
+SNK|kof94|拳皇 94|格斗||格斗之王94,拳皇1994,拳王94,格鬥天王94
+SNK|kof95|拳皇 95|格斗||格斗之王95,拳皇1995,拳王95,格鬥天王95
+SNK|kof96|拳皇 96|格斗||格斗之王96,拳皇1996,拳王96,格鬥天王96
+SNK|kof99|拳皇 99|格斗||格斗之王99,拳皇1999,拳王99,格鬥天王99
+SNK|kof2000|拳皇 2000|格斗||拳皇00,拳皇2000,拳王2000,格斗之王2000,格鬥天王2000
+SNK|kof2001|拳皇 2001|格斗||拳皇01,拳皇2001,拳王2001,格斗之王2001,格鬥天王2001
+SNK|kof2003 kf2k3pcb|拳皇 2003|格斗||拳皇03,拳皇2003,拳王2003,格斗之王2003,格鬥天王2003
+SNK|svc svcpcb|SNK 对卡普空 · 混沌|格斗|2442380|拳皇对街霸,SVC Chaos
+SNK|samsho|侍魂|格斗|999660|侍魂1,武士魂
+SNK|samsho3|侍魂 3 · 斩红郎无双剑|格斗|999660|侍魂三
+SNK|samsho5|侍魂零|格斗|999660|侍魂5
+SNK|samsh5sp|侍魂零特别版|格斗|999660|侍魂5特别版
+SNK|lastblad|月华剑士|格斗|465840|月华剑士1,月華劍士
+SNK|fatfury1|饿狼传说|格斗||饿狼传说1
+SNK|fatfury2|饿狼传说 2|格斗
+SNK|fatfursp|饿狼传说 特别版|格斗
+SNK|fatfury3|饿狼传说 3|格斗
+SNK|rbff1|真饿狼传说|格斗
+SNK|rbffspec|真饿狼传说 特别版|格斗
+SNK|rbff2|真饿狼传说 2|格斗|3359900
+SNK|aof|龙虎之拳|格斗||龙虎拳
+SNK|aof2|龙虎之拳 2|格斗||龙虎拳2
+SNK|aof3|龙虎之拳外传|格斗||龙虎之拳3
+SNK|kizuna|风云超级双打|格斗|3359910|风云默示录2
+SNK|savagere|风云默示录|格斗
+SNK|sengoku|战国传承|动作
+SNK|sengoku2|战国传承 2|动作
+SNK|burningf|燃烧战斗|动作||燃烧格斗
+SNK|mutnat|变异国度|动作||变身忍者
+SNK|roboarmy|机械战警军团|动作||机器军团
+SNK|tophuntr|顶尖猎人|动作
+SNK|nam1975|越战 1975|射击
+SNK|lresort|最后防线|射击||最后的堡垒
+SNK|gpilots|幽灵飞行员|射击
+SNK|alpham2|战机 ASO II|射击||装甲战机2
+SNK|neocup98|Neo Geo 世界杯 98|体育||世界杯足球
+SNK|ssideki|得点王|体育||超级足球
+SNK|ssideki2|得点王 2|体育
+SNK|ssideki3|得点王 3|体育
+SNK|ssideki4|得点王 4|体育
+SNK|bstars2|棒球明星 2|体育|366230
+SNK|2020bb|超级棒球 2020|体育
+SNK|athena|雅典娜|动作|865940
+SNK|psychos|超能力战士|动作|865940|超能力兵团
+SNK|ikari|怒|射击|865940|怒之战士,怒1
+SNK|victroad|怒Ⅱ · 胜利之路|射击|865940|怒2
+SNK|ikari3|怒Ⅲ · 救援|动作|865940|怒3
+SNK|gwar|古巴战士|射击|865940|游击战,切格瓦拉
+SNK|pow|脱狱|动作|865940|越狱
+SNK|prehisle|史前岛|射击|865940|原始岛
+SNK|aso|战机 ASO|射击|865940
+SNK|chopper|航空骑兵物语|射击|865940
+SNK|streetsm|街头小子|格斗|865940
+SNK|tnk3|坦克大战 TNK III|射击|865940
+SNK|vanguard|先锋号|射击|865940
+SNK|bbusters|野兽克星|射击|865940
+SNK|searchar|搜索与救援|射击|865940
+SNK|timesold|时空战士|射击|865940
+科乐美|contra|魂斗罗|射击|1018020|魂斗罗1,街机魂斗罗
+科乐美|scontra|超级魂斗罗|射击|1018020|魂斗罗2
+科乐美|tmnt|忍者神龟|动作|1659600|忍者龟,忍者神龟1
+科乐美|ssriders|日落骑士|射击||西部牛仔,日落牛仔,落日骑士
+科乐美|xmen|X 战警|动作||变种人,漫威
+科乐美|simpsons|辛普森一家|动作||辛普森家庭
+科乐美|aliens|异形 2|射击||异形大战
+科乐美|vendetta|罪恶战士 2|动作||复仇者,暴力街区
+科乐美|crimfght|罪恶战士|动作
+科乐美|viostorm|暴力风暴|动作||暴力快打
+科乐美|metamrph|变身战士|动作||兽化战士
+科乐美|mystwarr|神秘战士|动作||忍者战士
+科乐美|moo|西部牛仔警长|动作||雷霆牛仔
+科乐美|asterix|高卢英雄|动作||高卢奇兵
+科乐美|gijoe|特种部队|射击||特种部队GIJoe
+科乐美|jackal|赤色要塞|射击||赤色要塞吉普车
+科乐美|gberet|绿色兵团|动作||绿贝雷帽
+科乐美|hcastle|恶魔城 · 闹鬼城堡|动作|1018000|恶魔城街机版,Haunted Castle
+科乐美|nemesis|宇宙巡航机|射击|1018000|Gradius
+科乐美|vulcan|宇宙巡航机Ⅱ|射击|1018000|Gradius2,宇宙巡航机2
+科乐美|gradius3|宇宙巡航机Ⅲ|射击||Gradius3,宇宙巡航机3
+科乐美|salamand|沙罗曼蛇|射击|1018000|生命之力
+科乐美|twinbee|兵蜂|射击|1018000
+科乐美|blswhstl|出击吧！兵蜂|射击||兵蜂2
+科乐美|ajax|A-JAX · 台风战机|射击|1018000
+科乐美|thunderx|雷霆战机|射击|1018000|雷霆十字
+科乐美|thndrx2|雷霆战机Ⅱ|射击||雷霆十字2
+科乐美|scramble|争夺战|射击|1018000
+科乐美|parodius|沙罗曼蛇外传|射击||疯狂大射击
+科乐美|gokuparo|极上沙罗曼蛇|射击||极上疯狂大射击
+科乐美|xexex|宇宙战机 Xexex|射击
+科乐美|circusc|马戏团|动作||马戏团查理
+科乐美|yiear|功夫|格斗||功夫小子
+科乐美|frogger|青蛙过河|益智
+科乐美|goonies|七宝奇谋|动作||七宝奇谋冒险
+科乐美|trackfld|田径运动会|体育||奥运会
+科乐美|hyperspt|超级运动会|体育
+科乐美|rungun|灌篮高手 Run and Gun|体育||篮球
+世嘉|goldnaxe|战斧|动作||黄金战斧,金斧头
+世嘉|ga2|战斧 · 死亡复仇者|动作||战斧2,战斧归来
+世嘉|gaxeduel|战斧 · 决斗|格斗
+世嘉|shinobi|忍|动作||忍者,忍1
+世嘉|shdancer|影舞者|动作||忍2
+世嘉|altbeast|兽王记|动作||变身兽王
+世嘉|astorm|异形风暴|动作
+世嘉|spidey|蜘蛛侠|动作||漫威
+世嘉|mwalk|迈克尔杰克逊 · 月球漫步|动作||月球漫步者
+世嘉|ddcrew|热血快打|动作||D.D. Crew
+世嘉|arabfgt|阿拉伯格斗|动作
+世嘉|sonic|世嘉索尼克|动作||刺猬索尼克,音速小子
+世嘉|schamp|索尼克格斗|格斗||索尼克战士
+世嘉|wboy|神奇小子|动作||冒险岛
+世嘉|wbml|神奇小子 · 怪物之地|动作
+世嘉|wb3|神奇小子 3|动作
+世嘉|vf|VR 战士|格斗||虚拟战士,VR快打
+世嘉|vf2|VR 战士 2|格斗||虚拟战士2,VR快打2
+世嘉|fvipers|格斗之蛇|格斗
+世嘉|lastbrnx|东京番外地|格斗
+世嘉|outrun|超越赛车|赛车||极速狂飙,欧亚大赛车
+世嘉|daytona|美国赛车 · Daytona USA|赛车||美国赛车,戴通纳
+世嘉|srallyc|世嘉拉力锦标赛|赛车||世嘉拉力赛
+世嘉|hangon|世界摩托车大赛|赛车||摩托车
+世嘉|shangon|超级摩托车大赛|赛车
+世嘉|vr|VR 赛车|赛车||虚拟赛车
+世嘉|aburner2|冲破火网Ⅱ|射击||冲破火网2
+世嘉|sharrier|太空哈利|射击||空间哈利
+世嘉|vcop|VR 特警|射击||虚拟警察
+世嘉|vcop2|VR 特警 2|射击||虚拟警察2
+世嘉|hotd|死亡之屋|射击||鬼屋
+世嘉|fantzone|幻想空间|射击
+世嘉|fantzn2|幻想空间 2|射击
+世嘉|columns|宝石方块|益智||魔法宝石
+世嘉|puyo|魔法气泡|益智||噗哟噗哟
+世嘉|puyopuy2|魔法气泡通|益智||魔法气泡2
+南梦宫|tekken|铁拳|格斗||铁拳1
+南梦宫|tekken2|铁拳 2|格斗
+南梦宫|tekken3|铁拳 3|格斗
+南梦宫|tektagt|铁拳 TAG|格斗||铁拳双打,铁拳TT
+南梦宫|souledge|刀魂|格斗||魂之利刃
+南梦宫|soulclbr|灵魂能力|格斗||刀魂2
+南梦宫|puckman pacman|吃豆人|益智|394160|小精灵,Pac-Man
+南梦宫|mspacman|吃豆人小姐|益智|403410|吃豆人女士
+南梦宫|pacland|吃豆人乐园|动作
+南梦宫|pacmania|吃豆人狂热|益智
+南梦宫|galaxian|小蜜蜂|射击||银河战士
+南梦宫|galaga|大蜜蜂|射击|403430|蜜蜂2
+南梦宫|galaga88|大蜜蜂 88|射击
+南梦宫|digdug|打空气|益智|403400|挖地小子
+南梦宫|digdug2|打空气 2|益智
+南梦宫|mappy|猫捉老鼠|动作||警察鼠
+南梦宫|xevious|铁板阵|射击
+南梦宫|rallyx|迷魂车|赛车||拉力赛车
+南梦宫|nrallyx|新迷魂车|赛车
+南梦宫|tankfrce|坦克力量|射击||坦克大战
+南梦宫|tankbatt|坦克大战|射击
+南梦宫|timecris|化解危机|射击||时间危机
+南梦宫|ptblank|枪弹小子|射击
+南梦宫|ridgerac|山脊赛车|赛车
+南梦宫|ridgera2|山脊赛车 2|赛车
+南梦宫|polepos|杆位赛车|赛车
+南梦宫|rthunder|滚雷|动作||滚动雷霆
+南梦宫|rthun2|滚雷 2|动作
+南梦宫|splatter|分尸屋|动作||妖怪屋
+南梦宫|todruaga|迷宫塔|动作||龙之塔
+太东|invaders|太空侵略者|射击||太空入侵者
+太东|bublbobl|泡泡龙|动作|1287030|泡泡龙初代
+太东|bublbob2|泡泡龙Ⅱ|动作||泡泡龙2
+太东|pbobble pbobblen|益智泡泡龙|益智||泡泡龙,泡泡龙消除
+太东|pbobble2 pbobbl2n|益智泡泡龙 2|益智
+太东|pbobble3|益智泡泡龙 3|益智
+太东|pbobble4|益智泡泡龙 4|益智
+太东|rbisland|彩虹岛|动作||彩虹群岛
+太东|arkanoid|打砖块|益智||快打砖块
+太东|arknoid2|打砖块 2|益智
+太东|arkretrn|打砖块 · 回归|益智
+太东|darius|大流士战机|射击|1638330|太空战斗机
+太东|darius2|大流士战机Ⅱ|射击|1638330|大流士战机2
+太东|dariusg|大流士战机外传|射击|1638330
+太东|gdarius2|G 大流士战机 Ver.2|射击|1640160
+太东|gunlock|雷霆战机 RayForce|射击|2478020|光线风暴,Layer Section
+太东|raystorm|雷霆风暴 RayStorm|射击|2478020|光线风暴
+太东|raycris|雷霆危机 RayCrisis|射击|2478020|光线危机
+太东|metalb|金属黑鹰|射击||金属黑
+太东|opwolf|野狼行动|射击|3099790|狼之行动
+太东|othunder|雷霆行动|射击|3099790
+太东|nightstr|夜行者|射击|3099790|夜袭者
+太东|spacegun|太空枪|射击|3099790
+太东|ninjaw|忍者战士|动作
+太东|growl|动物保卫战 Growl|动作||森林保护者
+太东|kikikai|奇奇怪界|射击
+太东|cadash|卡达叙|角色
+太东|elevator|电梯大战|动作
+太东|chasehq|追逐总部|赛车||追捕
+太东|rastan|拉斯坦传奇|动作
+IGS|dmnfrnt|魔域战线|射击|3417140|魔域战线恶魔前线
+IGS|killbld|傲剑狂刀|格斗
+IGS|killbldp|傲剑狂刀 · 加强版|格斗
+IGS|svg|圣魔世纪|格斗
+IGS|photoy2k|大家来找碴|益智||大家来找茬,超级比一比
+IGS|puzzli2|泡泡鱼 2|益智
+IGS|drgnwrld|龙世界|益智
+IGS|dragwld2|龙世界 2|益智
+IGS|ddp2|怒首领蜂Ⅱ · 蜂暴|射击||怒首领蜂2
+任天堂|dkong|大金刚|动作||森喜刚,金刚
+任天堂|dkongjr|小金刚|动作||大金刚二代
+任天堂|dkong3|大金刚 3|射击
+任天堂|mario|马里奥兄弟|动作||水管工,马力欧,玛丽兄弟
+任天堂|suprmrio|超级马里奥兄弟 · VS|动作||超级玛丽,超级马力欧
+任天堂|iceclimb|敲冰块|动作||爱斯基摩人
+任天堂|popeye|大力水手|动作
+任天堂|punchout|拳无虚发|体育||拳击
+任天堂|spnchout|超级拳无虚发|体育
+任天堂|balonfgt|气球大战|动作
+任天堂|excitebk|越野摩托|赛车
+任天堂|duckhunt|打鸭子|射击||猎鸭
+任天堂|drmario|马里奥医生|益智||马力欧医生
+Technōs|ddragon|双截龙|动作|314150|双截龙1
+Technōs|ddragon2|双截龙Ⅱ · 复仇|动作|314150|双截龙2
+Technōs|ddragon3|双截龙Ⅲ · 罗塞塔之石|动作|314150|双截龙3
+Technōs|doubledr|双截龙 · 格斗版|格斗
+Technōs|renegade|热血硬派|动作||热血系列
+Technōs|spdodgeb|热血躲避球|体育||热血高校
+Technōs|sdodgeb|热血躲避球 · Neo Geo|体育
+Technōs|ctribe|斗殴一族|动作||暴力部落
+Technōs|shadfrce|变身忍者|动作
+Technōs|wwfwfest|世界摔跤狂热|体育
+彩京|s1945|打击者 1945|射击|4123570|彩京1945
+彩京|s1945iii|打击者 1945 III|射击|4123630|打击者1999,彩京1945三代
+彩京|s1945p|打击者 1945 Plus|射击||彩京1945加强版
+彩京|gunbird|武装飞鸟|射击|4123540
+彩京|samuraia|战国 Ace|射击|4123500|战国王牌
+彩京|dragnblz|龙之光辉|射击|4123700|龙之怒火
+彩京|soldivid|太阳表决|射击|4123670|太阳战机
+彩京|gnbarich|弹珠台 GUNBARICH|益智|4123560
+彩京|sbomberb|太空轰炸机|射击
+CAVE|donpachi|首领蜂|射击
+CAVE|ddonpach|怒首领蜂|射击
+CAVE|ddp3|怒首领蜂 · 大往生|射击
+CAVE|ddpdfk|怒首领蜂 · 大复活|射击|464450
+CAVE|dfkbl|怒首领蜂 · 大复活黑版|射击|464450
+CAVE|ddpsdoj|怒首领蜂 · 最大往生|射击
+CAVE|mushisam|虫姬|射击|377860|虫姬大人
+CAVE|futari15|虫姬双人版 1.5|射击
+CAVE|futaribl|虫姬双人版 · 黑版|射击
+CAVE|esprade|超能力大战|射击
+CAVE|espgal|超能力战机 ESPGaluda|射击||圣灵之翼
+CAVE|espgal2|超能力战机 ESPGaluda 2|射击
+CAVE|guwange|魂之力量|射击||神威
+CAVE|ket|绊地狱|射击||绊地狱绊
+CAVE|deathsml|死亡微笑|射击|1884300
+CAVE|dsmbl|死亡微笑 · 超黑版|射击|1884300
+CAVE|ibara|铸蔷薇|射击
+东亚企划|snowbro2|雪人兄弟 2|动作||雪山兄弟2
+东亚企划|twincobr|双鹰|射击|2022910|究极虎
+东亚企划|truxton|达人|射击|2022880|Tatsujin
+东亚企划|truxton2|达人王|射击|2023010|达人2
+东亚企划|fshark|飞鲨|射击|2022990|飞翔鲛
+东亚企划|fireshrk|鲛！鲛！鲛！|射击|2237200|火鲨,飞鲨2
+东亚企划|outzone|特殊部队 Out Zone|射击|2022920|前线战士
+东亚企划|zerowing|零翼战机|射击|2011900
+东亚企划|hellfire|地狱火|射击|2237190
+东亚企划|batsugun|究极战机 Batsugun|射击|2023000|东亚最后之作
+东亚企划|fixeight|银河战士 FixEight|射击|2023180
+东亚企划|dogyuun|疾风战机 Dogyuun|射击|2023200
+东亚企划|vimana|维摩那|射击|2023170
+西武开发|raiden2|雷电Ⅱ|射击||雷电2
+西武开发|raidendx|雷电 DX|射击||雷电豪华版
+西武开发|rdft|雷电战机|射击|407600|雷电战士,雷电Fighters
+西武开发|rdft2|雷电战机 2|射击|407600|雷电战士2
+西武开发|rfjet|雷电战机 Jet|射击|407600|雷电战士JET
+西武开发|viprp1|毒蛇战机|射击
+Irem|rtype|异形战机|射击|928390|R型战机
+Irem|rtype2|异形战机Ⅱ|射击|928390|异形战机2
+Irem|rtypeleo|异形战机 Leo|射击
+Irem|imgfight|战机 Image Fight|射击||形象战机
+Irem|xmultipl|X 倍增战机|射击
+Irem|gunforce|火力战士|射击
+Irem|gunforc2|火力战士Ⅱ|射击||火力战士2
+Irem|inthunt|海底大战争|射击
+Irem|airduel|空中决战|射击
+Irem|hook|铁钩船长|动作||彼得潘
+Irem|uccops|暴力刑警|动作||都市战士
+Irem|nbbatman|忍者棒球|动作||棒球小子,棒球忍者
+Irem|kungfum|功夫小子|动作||成龙踢馆
+Irem|vigilant|义警|动作
+Irem|nspirit|最后的忍道|动作
+Irem|dynablst|炸弹人|益智||爆破人
+Irem|bbmanw|炸弹人世界|益智
+Data East|captaven|美国队长与复仇者|动作||复仇者联盟
+Data East|robocop|机械战警|动作||机器战警
+Data East|robocop2|机械战警 2|动作
+Data East|cninja|战斗原始人|动作||原始人,Joe and Mac
+Data East|baddudes|坏小子对龙忍|动作||坏小子对龙忍
+Data East|nslasher|暗夜杀手|动作||夜行者
+Data East|darkseal|暗黑封印|动作
+Data East|wizdfire|暗黑封印 2|动作
+Data East|btime|汉堡时代|益智
+Data East|magdrop2|魔法水滴 2|益智
+Data East|magdrop3|魔法水滴 3|益智
+Data East|wjammers|飞盘大战|体育||风之飞盘
+ADK|wh1|世界英雄|格斗
+ADK|wh2|世界英雄 2|格斗
+ADK|wh2j|世界英雄 2 Jet|格斗
+ADK|whp|世界英雄 完美版|格斗
+ADK|ninjamas|忍者大师|格斗|3822230
+ADK|twinspri|闪亮之星|射击|366280
+ADK|maglord|魔法领主|动作
+Midway|mk|真人快打|格斗|3454980|魔宫帝国
+Midway|mk2|真人快打Ⅱ|格斗|3454980|真人快打2
+Midway|mk3|真人快打 3|格斗|3454980
+Midway|umk3 umk3r11|终极真人快打 3|格斗|3454980
+Midway|nbajam|NBA 嘉年华|体育||NBA篮球
+Midway|nbajamte|NBA 嘉年华 · 锦标赛|体育
+SNK|shocktro|突击奇兵|射击|366270|震撼突击队
+SNK|shocktr2|突击奇兵 2|射击|465870|震撼突击队2
+# 仅独立发行版，末两列为英文名称和发行年份
+卡普空|@cvspro|卡普空对 SNK 千年之战 2000 Pro|格斗|2400430|街霸对拳皇,Capcom vs SNK|Capcom vs. SNK Millennium Fight 2000 Pro|2001
+卡普空|@cvs2|卡普空对 SNK 2|格斗|2400430|街霸对拳皇2,CVS2|Capcom vs. SNK 2|2001
+卡普空|@cfj|卡普空格斗进化|格斗|2400430|卡普空格斗大赛,Capcom Fighting Jam|Capcom Fighting Evolution|2004
+卡普空|@sfz3up|街头霸王 ZERO 3 Upper|格斗|2400430|街霸ZERO3,少年街霸3|Street Fighter Alpha 3 Upper|2001
+卡普空|@pstone|能量宝石|格斗|2400430|力量宝石|Power Stone|1999
+卡普空|@pstone2|能量宝石 2|格斗|2400430|力量宝石2|Power Stone 2|2000
+卡普空|@pj|燃烧吧！正义学园|格斗|2400430|私立正义学园2|Project Justice|2000
+卡普空|@mvc2|漫威对卡普空 2|格斗|2634890|漫画英雄对卡普空2,漫威VS卡普空2,MVC2|Marvel vs. Capcom 2|2000
+科乐美|@tmnt2|忍者神龟 2 · 时空武士|动作|1659600|忍者龟2,忍者神龟时空大冒险|Teenage Mutant Ninja Turtles: Turtles in Time|1991

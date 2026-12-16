@@ -1,0 +1,992 @@
+[
+  {
+    "family": "怪鸭历险记",
+    "title": "怪鸭历险记 · 美版",
+    "rom": "Darkwing Duck (USA)",
+    "hashes": [
+      "C7B81EE2FF158A58582BC1BF508FFB1213E7A53A",
+      "5AAD6D1022C7EA13F69056A5A64FCF4C7BB737A6"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GZOGSUVK"
+      },
+      {
+        "title": "无限体力",
+        "code": "AVVNSOOG"
+      },
+      {
+        "title": "开局九条命",
+        "code": "AYSKXPLN"
+      },
+      {
+        "title": "自动拾取部分道具",
+        "code": "PZPEOX"
+      },
+      {
+        "title": "自动过关",
+        "code": "IIIIII"
+      },
+      {
+        "title": "无敌",
+        "code": "007C:01"
+      },
+      {
+        "title": "无限雷电能量",
+        "code": "05C0:79"
+      }
+    ]
+  },
+  {
+    "family": "怪鸭历险记",
+    "title": "怪鸭历险记 · 欧版",
+    "rom": "Darkwing Duck (Europe)",
+    "hashes": [
+      "8C73E5F724AE8957570B0EA1B411E1AC5061BB24",
+      "4BE8094AF62FB61CA492D8B1DF800FDDB8F92F0C"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GZOGSUVK"
+      },
+      {
+        "title": "无限体力",
+        "code": "AVVNSOOG"
+      },
+      {
+        "title": "开局九条命",
+        "code": "AYSKXPLN"
+      },
+      {
+        "title": "自动拾取部分道具",
+        "code": "PZPEOX"
+      },
+      {
+        "title": "自动过关",
+        "code": "IIIIII"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战 · 美版",
+    "rom": "Chip 'n Dale - Rescue Rangers (USA)",
+    "hashes": [
+      "8F99E72354ED75469290D3F997CFF6C9E393A781",
+      "BD21B1C548F183A136B1357A283E46F73702D08D"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GAPITX"
+      },
+      {
+        "title": "无限体力",
+        "code": "AOEITEEN"
+      },
+      {
+        "title": "超级跳跃",
+        "code": "ZEXKNPTE"
+      },
+      {
+        "title": "碰撞无敌",
+        "code": "AAKAYEPA"
+      },
+      {
+        "title": "无限续关",
+        "code": "ENXSYPVK"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战 · 欧版",
+    "rom": "Chip 'n Dale - Rescue Rangers (Europe)",
+    "hashes": [
+      "82595A9E5F20270783C78E7E6EC3449691F57945",
+      "633ADA8089578C04CCF18F8EBD4B02051AB43847"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GAPITX"
+      },
+      {
+        "title": "无限体力",
+        "code": "AOEITEEN"
+      },
+      {
+        "title": "超级跳跃",
+        "code": "ZEXKNPTE"
+      },
+      {
+        "title": "碰撞无敌",
+        "code": "AAKAYEPA"
+      },
+      {
+        "title": "无限续关",
+        "code": "ENXSYPVK"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战 · 日版",
+    "rom": "Chip to Dale no Daisakusen (Japan)",
+    "hashes": [
+      "D488C43131D494A3302F8D468037629072C4C1A5",
+      "F42C43693C6819160E20DD06776AC75BE3544DAB"
+    ],
+    "cheats": [
+      {
+        "title": "选择键打开调试模式",
+        "code": "ENOAUPEI"
+      },
+      {
+        "title": "选择键清除敌人和苹果",
+        "code": "EYOAUZEI"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战Ⅱ · 美版",
+    "rom": "Chip 'n Dale - Rescue Rangers 2 (USA)",
+    "hashes": [
+      "F3BE7E53547087CA2A7B0F9040A2BB5E8E773BD0",
+      "62298489FAF7A482AF33BE307631D7FF5D9003F6"
+    ],
+    "cheats": [
+      {
+        "title": "双人无限生命",
+        "code": "NXKZKTVI"
+      },
+      {
+        "title": "双人无限体力",
+        "code": "OUXLLEVS"
+      },
+      {
+        "title": "无限续关",
+        "code": "OXUNGIVK"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战Ⅱ · 欧版",
+    "rom": "Chip 'n Dale - Rescue Rangers 2 (Europe)",
+    "hashes": [
+      "AC203FA39B86A9A98600349BBF3E8F5F6058AC56",
+      "C387D49B371C5BCD1FAAD1F5B138372347504294"
+    ],
+    "cheats": [
+      {
+        "title": "双人无限生命",
+        "code": "NXKZKTVI"
+      },
+      {
+        "title": "双人无限体力",
+        "code": "OUXLLEVS"
+      },
+      {
+        "title": "无限续关",
+        "code": "OXUNGIVK"
+      }
+    ]
+  },
+  {
+    "family": "松鼠大战",
+    "title": "松鼠大战Ⅱ · 日版",
+    "rom": "Chip to Dale no Daisakusen 2 (Japan)",
+    "hashes": [
+      "1D3EAB4845AB414F1809AA79E2BC738905FAFA96",
+      "BF1EE3765229AA4A1F5B5E540AC0661107099CB6"
+    ],
+    "cheats": [
+      {
+        "title": "双人无敌",
+        "code": "ESNZAIEY"
+      },
+      {
+        "title": "双人无限体力",
+        "code": "SUNZOSVS"
+      },
+      {
+        "title": "双人无限生命",
+        "code": "SUNZVIVI"
+      }
+    ]
+  },
+  {
+    "family": "冒险岛",
+    "title": "冒险岛 · 美版",
+    "rom": "Adventure Island (USA)",
+    "hashes": [
+      "AC34732D64566947891CD1ECE23216DB32A06EAE",
+      "E8EA2DEB2D65FC64F0DC038A2C95CA6CE8CA31B9"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "003F:09"
+      },
+      {
+        "title": "无敌",
+        "code": "0072:00+00AB:82"
+      },
+      {
+        "title": "无限时间",
+        "code": "0076:0F"
+      },
+      {
+        "title": "保留道具",
+        "code": "SZXEAPSA+SZXEZPSA"
+      },
+      {
+        "title": "显示隐藏蛋",
+        "code": "EIOZNLEY"
+      }
+    ]
+  },
+  {
+    "family": "冒险岛",
+    "title": "冒险岛 · 日版",
+    "rom": "Takahashi Meijin no Bouken-jima (Japan)",
+    "hashes": [
+      "305E90EB8D051ED28677D95D8970C88B7ADA5234",
+      "C29DB95E06FC258CA45C029AF10CAA0C48B416BE"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "EEAAAA"
+      },
+      {
+        "title": "无敌",
+        "code": "EEYUUY"
+      },
+      {
+        "title": "无限体力",
+        "code": "SZVKPAVG"
+      },
+      {
+        "title": "空中跳跃",
+        "code": "AEVAAGTZ+AEVAIGPZ"
+      },
+      {
+        "title": "显示隐藏蛋",
+        "code": "NYOZOLTE"
+      }
+    ]
+  },
+  {
+    "family": "冒险岛",
+    "title": "冒险岛Ⅱ · 美版",
+    "rom": "Adventure Island II (USA)",
+    "hashes": [
+      "BD2C9B3023759D09F3C4A97F7CA4886A2F41B926",
+      "D30741F41F76B34C08032FC61579DC5963F1443D"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXNLOKVK"
+      },
+      {
+        "title": "无限体力",
+        "code": "07D3:0F"
+      },
+      {
+        "title": "保留道具",
+        "code": "VTPZAE"
+      },
+      {
+        "title": "无敌",
+        "code": "0076:00"
+      },
+      {
+        "title": "无限跳跃",
+        "code": "GZELPZVG"
+      }
+    ]
+  },
+  {
+    "family": "冒险岛",
+    "title": "冒险岛Ⅱ · 日版",
+    "rom": "Takahashi Meijin no Bouken-jima II (Japan)",
+    "hashes": [
+      "1AD426971885BE52B5AAAE9B0EE33C74FE93488E",
+      "F627A9D5A2D8488AFDBEDFB650AA932656B0E439"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXVUSKVK"
+      },
+      {
+        "title": "无限时间",
+        "code": "SZUIGEVK"
+      },
+      {
+        "title": "无限道具",
+        "code": "SXOUSOGK"
+      },
+      {
+        "title": "道具各九个",
+        "code": "PAEZSLAE"
+      }
+    ]
+  },
+  {
+    "family": "冒险岛",
+    "title": "冒险岛Ⅲ · 美版",
+    "rom": "Adventure Island 3 (USA)",
+    "hashes": [
+      "DAE249756B7A511BA31BBB6F1A6C9C1F0B96A7C5",
+      "F77EB86932844A92834EF12C059A3F5B815DAC07"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXNLISSE"
+      },
+      {
+        "title": "无敌",
+        "code": "EIOXYPEY"
+      },
+      {
+        "title": "无限体力",
+        "code": "SKOYOSVK"
+      },
+      {
+        "title": "坐骑和滑板无敌",
+        "code": "GXXZNNPZ+GXKXNVPZ+GXSZUVPZ"
+      }
+    ]
+  },
+  {
+    "family": "雪人兄弟",
+    "title": "雪人兄弟 · 美版",
+    "rom": "Snow Brothers (USA)",
+    "hashes": [
+      "3ABD697C00F86BADD73C59DCA11D1D439936C31F",
+      "76E71F32551D60D3AF26EB4AD15F4BDE7C6CA29B"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXNEUYVI"
+      },
+      {
+        "title": "开局十条命",
+        "code": "PAXXPLZE"
+      },
+      {
+        "title": "保留强化能力",
+        "code": "OUOOGEOO"
+      },
+      {
+        "title": "开局全强化",
+        "code": "YAEEYAAE"
+      },
+      {
+        "title": "一号玩家无敌",
+        "code": "03D2:01"
+      },
+      {
+        "title": "二号玩家无敌",
+        "code": "03D3:01"
+      }
+    ]
+  },
+  {
+    "family": "雪人兄弟",
+    "title": "雪人兄弟 · 欧版",
+    "rom": "Snow Brothers (Europe)",
+    "hashes": [
+      "8BBA204BA169E8027CF9606625A2DB5D2D80E6C2",
+      "0A571E3A0130D58431E5890966805230D2820C05"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXNEUYVI"
+      },
+      {
+        "title": "开局十条命",
+        "code": "PAXXPLZE"
+      },
+      {
+        "title": "保留强化能力",
+        "code": "OUOOGEOO"
+      },
+      {
+        "title": "开局全强化",
+        "code": "YAEEYAAE"
+      }
+    ]
+  },
+  {
+    "family": "忍者神龟",
+    "title": "忍者神龟Ⅱ 街机版 · 美版",
+    "rom": "Teenage Mutant Ninja Turtles II - The Arcade Game (USA)",
+    "hashes": [
+      "78E552F3D881451CEAD6060E4BFA9211C070D281",
+      "DEE9CF8DCC91DE3F9C65181A07E7E84F7570363D"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "AAEAULPA"
+      },
+      {
+        "title": "开局九条命",
+        "code": "PEOIAPZE"
+      },
+      {
+        "title": "攻击强化",
+        "code": "PEXTKZZE"
+      },
+      {
+        "title": "跳跃攻击强化",
+        "code": "PEOVKZGE"
+      }
+    ]
+  },
+  {
+    "family": "忍者神龟",
+    "title": "忍者神龟 · 日版",
+    "rom": "Teenage Mutant Ninja Turtles (Japan)",
+    "hashes": [
+      "50F5F0A4B143C98391A1BAE8FB7C15BEE32A078A",
+      "993F0DAF561292831A65164CDC71BF4380D59513"
+    ],
+    "cheats": [
+      {
+        "title": "无限体力",
+        "code": "SZETUKSO+SZUANNSO"
+      },
+      {
+        "title": "无限生命",
+        "code": "SZSAVUOO"
+      },
+      {
+        "title": "无敌",
+        "code": "ESSAPZEY"
+      }
+    ]
+  },
+  {
+    "family": "忍者神龟",
+    "title": "忍者神龟Ⅲ · 美版",
+    "rom": "Teenage Mutant Ninja Turtles III - The Manhattan Project (USA)",
+    "hashes": [
+      "B415746DB6F5165D88D61A25CDC18EEDA0AABA48",
+      "B3228341C41EDD6751AF37FD3DC83B07899A6D55"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "AENKLZPA"
+      },
+      {
+        "title": "无限体力",
+        "code": "SLXUTXVS+SLKXPKSO"
+      },
+      {
+        "title": "超级跳跃",
+        "code": "AZUGVYAG"
+      },
+      {
+        "title": "无限续关",
+        "code": "SXNSKKVK"
+      },
+      {
+        "title": "首领伤害加成",
+        "code": "OXOIAXSU+AXOIPXPP+AEOIZZTA"
+      }
+    ]
+  },
+  {
+    "family": "忍者神龟",
+    "title": "忍者神龟 · 美版",
+    "rom": "Teenage Mutant Ninja Turtles (USA)",
+    "hashes": [
+      "71BAB66D5C63B12C1E2B8E7CFEBFA4B88256929C",
+      "B239C2D48E84CA676DEE4461D4D6A1F77F34255D"
+    ],
+    "cheats": [
+      {
+        "title": "全员无限体力",
+        "code": "AOSOUAST"
+      },
+      {
+        "title": "减免大部分伤害",
+        "code": "GXSOUAST"
+      },
+      {
+        "title": "水下无限时间",
+        "code": "ULSXXPVK"
+      },
+      {
+        "title": "披萨回满体力",
+        "code": "AEOOGTZA"
+      }
+    ]
+  },
+  {
+    "family": "热血物语",
+    "title": "热血物语 · 美版",
+    "rom": "River City Ransom (USA)",
+    "hashes": [
+      "50DDEF044CBCDD681198697093858B82EF26BC8F",
+      "CA794E6A2B0ECF69B2BE1753D379CCE6434C49D7"
+    ],
+    "cheats": [
+      {
+        "title": "初始属性翻倍",
+        "code": "TOSNAVYE"
+      },
+      {
+        "title": "体力升至99",
+        "code": "LVNYIVYL"
+      },
+      {
+        "title": "一击制胜",
+        "code": "SOSPPP"
+      },
+      {
+        "title": "超级重拳",
+        "code": "EKISSS"
+      },
+      {
+        "title": "无限金钱",
+        "code": "04C8:99"
+      }
+    ]
+  },
+  {
+    "family": "热血篮球",
+    "title": "热血篮球 · 日版",
+    "rom": "Nekketsu! Street Basket - Ganbare Dunk Heroes (Japan)",
+    "hashes": [
+      "2A647D47DEF0339026CCA13263FF750500B584E0",
+      "0FE282955F5CA4BEB8E4D1755C2FF110E31DC921"
+    ],
+    "cheats": [
+      {
+        "title": "一队锁定255分",
+        "code": "0166:FF"
+      },
+      {
+        "title": "二队锁定零分",
+        "code": "0167:00"
+      },
+      {
+        "title": "体力全满",
+        "code": "0621:07"
+      },
+      {
+        "title": "力量全满",
+        "code": "0625:07"
+      },
+      {
+        "title": "速度全满",
+        "code": "0615:07"
+      },
+      {
+        "title": "跳跃全满",
+        "code": "0619:07"
+      },
+      {
+        "title": "投篮全满",
+        "code": "061D:07"
+      }
+    ]
+  },
+  {
+    "family": "淘金者",
+    "title": "淘金者 · 美版",
+    "rom": "Lode Runner (USA)",
+    "hashes": [
+      "0C7D5688DF5DD94C70622D5FC8849E435D103D9E",
+      "D456FBFFDF41BBBA327D16CD1D776A6BDEDDB586"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GZNGYIVG"
+      },
+      {
+        "title": "无敌",
+        "code": "GXOKIGEY+GXOGTGEY+GZNGLGEY"
+      },
+      {
+        "title": "开局十条命",
+        "code": "ZASKLTIE"
+      },
+      {
+        "title": "重力增强",
+        "code": "GAUGVGYA+AAKGEGGA"
+      }
+    ]
+  },
+  {
+    "family": "淘金者",
+    "title": "淘金者 · 日版",
+    "rom": "Lode Runner (Japan)",
+    "hashes": [
+      "7B47CCD9910088B1F8EE3F67A683C2A2827F0BFC",
+      "DE5D1C5C2E1CFA1573D18A050F816856869F233B"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GZNGYIVG"
+      },
+      {
+        "title": "无敌",
+        "code": "GXOKIGEY+GXOGTGEY+GZNGLGEY"
+      },
+      {
+        "title": "开局十条命",
+        "code": "ZASKLTIE"
+      },
+      {
+        "title": "重力增强",
+        "code": "GAUGVGYA+AAKGEGGA"
+      }
+    ]
+  },
+  {
+    "family": "炸弹人",
+    "title": "炸弹人 · 美版",
+    "rom": "Bomberman (USA)",
+    "hashes": [
+      "1A38860F7583E4619DACD293E80D80E7BD4EE021",
+      "D2BF7BD570430902114F1E3393F1FEB8B1C76E4D"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXPKAG"
+      },
+      {
+        "title": "时间停止",
+        "code": "SZIGAT"
+      },
+      {
+        "title": "开局最大威力",
+        "code": "EEKKALAP"
+      },
+      {
+        "title": "保留遥控器",
+        "code": "GXEKLGSA"
+      }
+    ]
+  },
+  {
+    "family": "炸弹人",
+    "title": "炸弹人 · 日版",
+    "rom": "Bomberman (Japan) (En)",
+    "hashes": [
+      "B3D3B6802E1057180BE58AB81FBB0FD0BD11908F",
+      "0B8A4BBB08D63D44AE4894D741CCC9F3779CB2BB"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "SXOGAGVG"
+      },
+      {
+        "title": "无限时间",
+        "code": "SZKKATVG"
+      },
+      {
+        "title": "无敌",
+        "code": "ATNIPASZ"
+      },
+      {
+        "title": "保留道具",
+        "code": "PANKTGAA"
+      }
+    ]
+  },
+  {
+    "family": "炸弹人",
+    "title": "炸弹人Ⅱ · 美版",
+    "rom": "Bomberman II (USA)",
+    "hashes": [
+      "AC670D3E8511C52E29EDFF08C82B45B64C446BA1",
+      "2E401097B7B6F5DE5B0F88E6A97C5675BD916801"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "GXKGKXVK"
+      },
+      {
+        "title": "无限时间",
+        "code": "GXXONEVK"
+      },
+      {
+        "title": "常驻遥控器",
+        "code": "AEKAZYLA"
+      },
+      {
+        "title": "无敌",
+        "code": "XTUEIZSO"
+      }
+    ]
+  },
+  {
+    "family": "彩虹岛",
+    "title": "彩虹岛 · 美版",
+    "rom": "Rainbow Islands (USA)",
+    "hashes": [
+      "01AC9F2DACDB8C9F2226D77D6048E7E31592A618",
+      "C444DF09D81B20BA54E2F0A8AA01702FFE5F5C68"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "OZUKTTVS"
+      },
+      {
+        "title": "无敌",
+        "code": "TSXGAKTP"
+      },
+      {
+        "title": "水位不升",
+        "code": "SZUEOSVK"
+      },
+      {
+        "title": "岛末获得大宝石",
+        "code": "054F:FF"
+      },
+      {
+        "title": "自动击败首领",
+        "code": "0038:00"
+      }
+    ]
+  },
+  {
+    "family": "彩虹岛",
+    "title": "彩虹岛 · 日版",
+    "rom": "Rainbow Islands - The Story of Bubble Bobble 2 (Japan)",
+    "hashes": [
+      "4353B46DAC24244E1F48EC9231631011567C67E3",
+      "88919310A4B5433562AB5DF0E3F5FE8FE0A61403"
+    ],
+    "cheats": [
+      {
+        "title": "无限生命",
+        "code": "OZUKTTVS"
+      },
+      {
+        "title": "无敌",
+        "code": "TSXGAKTP"
+      }
+    ]
+  },
+  {
+    "family": "绿色兵团",
+    "title": "绿色兵团 · 美版",
+    "rom": "Rush'n Attack (USA)",
+    "hashes": [
+      "D9119CFB91C2980C542AFF19600432119939CF0B",
+      "973DE9E0D7E96C789952E34B8AB66ADB5A1A5AF6"
+    ],
+    "cheats": [
+      {
+        "title": "一号玩家无限生命",
+        "code": "GZOEAYVG"
+      },
+      {
+        "title": "二号玩家无限生命",
+        "code": "GZOEIYVG"
+      },
+      {
+        "title": "保留强化",
+        "code": "AENASIPA"
+      },
+      {
+        "title": "无敌",
+        "code": "KAXAGYIA+KAXEYYIA"
+      }
+    ]
+  },
+  {
+    "family": "绿色兵团",
+    "title": "绿色兵团 · 欧版",
+    "rom": "Rush'n Attack (Europe)",
+    "hashes": [
+      "1C9FB9DF3E7FAAD766FFF0E17B5A9757E75B47CE",
+      "52FEE5216352E714B8E10EA136A2C3ACA640127D"
+    ],
+    "cheats": [
+      {
+        "title": "一号玩家无限生命",
+        "code": "GZOEAYVG"
+      },
+      {
+        "title": "二号玩家无限生命",
+        "code": "GZOEIYVG"
+      },
+      {
+        "title": "保留强化",
+        "code": "AENASIPA"
+      },
+      {
+        "title": "无敌",
+        "code": "KAXAGYIA+KAXEYYIA"
+      }
+    ]
+  },
+  {
+    "family": "赤色要塞",
+    "title": "赤色要塞 · 美版",
+    "rom": "Jackal (USA)",
+    "hashes": [
+      "C0067EB00E9F1F82561E9A96A5C2B7E22CEE806C",
+      "813E6A8BC0A502BB393F8729B1BC19836D5421A5"
+    ],
+    "cheats": [
+      {
+        "title": "双人无限生命",
+        "code": "SZPTSI"
+      },
+      {
+        "title": "双人开局九条命",
+        "code": "PAPKXX"
+      },
+      {
+        "title": "保留强化",
+        "code": "GXZTSG"
+      },
+      {
+        "title": "重生满强化",
+        "code": "LEZTKG"
+      },
+      {
+        "title": "一号玩家无敌",
+        "code": "0052:8D"
+      },
+      {
+        "title": "二号玩家无敌",
+        "code": "0053:8D"
+      }
+    ]
+  },
+  {
+    "family": "吞食天地",
+    "title": "吞食天地 · 美版",
+    "rom": "Destiny of an Emperor (USA)",
+    "hashes": [
+      "CC58BA9C622B0EE09CCEF2ED9F9E2DEEF4B518D4",
+      "AEF894686836EA03FB047FE87979AFEB079C350C"
+    ],
+    "cheats": [
+      {
+        "title": "无限策略点",
+        "code": "SZVUUESE"
+      },
+      {
+        "title": "战后大量经验和金钱",
+        "code": "APXYEZPP"
+      },
+      {
+        "title": "减少遭遇战",
+        "code": "EPUNTP"
+      },
+      {
+        "title": "免费购买三万军粮",
+        "code": "AEKPIZYZ+AEKPTZAP"
+      },
+      {
+        "title": "无限金钱",
+        "code": "6077:FF"
+      },
+      {
+        "title": "无限军粮",
+        "code": "607A:FF"
+      }
+    ]
+  },
+  {
+    "family": "吞食天地",
+    "title": "吞食天地Ⅱ · 日版",
+    "rom": "Tenchi o Kurau II - Shokatsu Koumei Den (Japan)",
+    "hashes": [
+      "CC1C05408DAFA5C1BBB9CB7675AABF47E167D747",
+      "C002BE9213E53221C247B38BA27F4CF6C9D15796"
+    ],
+    "cheats": [
+      {
+        "title": "无限金钱",
+        "code": "602D:FF"
+      },
+      {
+        "title": "全员大量经验",
+        "code": "6029:FF"
+      },
+      {
+        "title": "烟遁常驻",
+        "code": "008A:40"
+      },
+      {
+        "title": "皮甲免费",
+        "code": "AAOAILPA+AAOAGUGZ"
+      },
+      {
+        "title": "皮盔免费",
+        "code": "AAVAPLGT"
+      }
+    ]
+  },
+  {
+    "family": "重装机兵",
+    "title": "重装机兵 · 日版",
+    "rom": "Metal Max (Japan)",
+    "hashes": [
+      "F572565ED3FF22EA8CFA8FA133D4259075D87506",
+      "987DE59B4987056A29B53A11D93B76FCE4B34EAC"
+    ],
+    "cheats": [
+      {
+        "title": "关闭随机遇敌",
+        "code": "0544:00"
+      },
+      {
+        "title": "无限金钱",
+        "code": "645D:FF+645E:FF+645F:FF"
+      },
+      {
+        "title": "主角体力",
+        "code": "6466:FF"
+      },
+      {
+        "title": "二号体力",
+        "code": "6468:FF"
+      },
+      {
+        "title": "三号体力",
+        "code": "64EA:FF"
+      },
+      {
+        "title": "主角经验",
+        "code": "64C9:FF+64CA:FF+64CB:FF"
+      },
+      {
+        "title": "二号经验",
+        "code": "64CC:FF+64CD:FF+64CE:FF"
+      },
+      {
+        "title": "三号经验",
+        "code": "64CF:FF+64D0:FF+64D1:FF"
+      }
+    ]
+  }
+]

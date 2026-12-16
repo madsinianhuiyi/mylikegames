@@ -1,0 +1,56 @@
+星火游戏厅 | 新增平台与本地使用说明
+
+项目中原有的 569 款 FC 游戏保留原来的目录、存档及来源说明。
+本次新增 11 项。10 项来自 GitHub，另 1 项为本项目原创。游戏卡片使用实际运行截图。
+本地测试版本。部分模拟器包含非商业使用和再分发条款。准备对外发布或销售前，请逐项核对内核、游戏、素材和旧游戏库的授权及对应源码要求。
+
+SFC
+记忆翻牌 / Memory Game v1.02
+https://github.com/undisbeliever/memory-game/releases/tag/v1.02
+MIT，见 Memory-Game.txt。按 Enter 开始，J 翻牌。
+无名地牢 / Unnamed SNES tech demo v3
+https://github.com/undisbeliever/unnamed-snes-engine/releases/tag/tech-demo-alpha-v3
+引擎技术试玩。代码 MIT。音乐、美术、第三方组件等见 Unnamed-CREDITS.txt、Unnamed-LICENSE.txt、Unnamed-THIRD_PARTY_LICENSES.txt。
+
+GBA
+弹幕挑战 / BulletGBA v5.0.0
+https://github.com/pqrs-org/BulletGBA/releases/tag/v5.0.0
+The Unlicense，见 BulletGBA.txt。已旋转为竖屏。W/S 选择，K 确认，J 返回。
+
+MD
+方块对决、贪吃蛇竞技场、坦克竞技场、太空突围、双拍对决、彩砖弹球
+https://github.com/monteslu/retro-homebrew-games/releases/tag/build-27
+MIT，见 Retro-Homebrew-Games.txt。按 Enter 开始单人，标题画面按 H 选择双人。MD 的 A/B/C 分别是 H/J/K。部分画面使用短时像素保持来缓解逐帧清屏造成的闪烁。
+
+街机
+接星星 / Starfall，原创 8080 竖屏街机游戏，源码与构建程序位于 tools/starfall.py。
+空格投币，Enter 开始，A/D 移动接星。接满 16 颗获胜，漏接 3 颗结束。本作无配乐或采样。
+游戏包只包含本项目生成的原创机器码。使用 MAME 2003-Plus 中的 invaders 硬件驱动和插槽名，驱动会提示校验值与原机不同。
+在「经典街机」点「批量导入」并选择含 ZIP 的文件夹。游戏厅按校验值匹配 MAME 2003-Plus 或 FBNeo，保留原件。部分游戏另需配套文件，未附带商业街机 ROM 或 BIOS。
+
+PS1
+方块擂台 / Tetrade v1.0
+https://github.com/Logan-Campbell/Tetrade/releases/tag/v1.0
+MIT，见 Tetrade.txt 和 Tetrade-Credits.txt。游戏为 PS-X EXE 格式，仅送入模拟器。J/K 旋转，W 快速落下。
+使用模拟 BIOS 启动。某些光盘需自行提供兼容 BIOS。镜像中若有多个 BIN 文件，应打开同目录的 CUE。沙盒权限可能限制选择同目录的其他文件。
+
+键盘与存档
+1P 使用 WASD 移动、Enter 开始、空格选择。2P 使用方向键、/ 开始、M 选择。按键可在设置中修改。
+F5 快存、F8 快读、P 暂停、R 倒带、F11 全屏。存档与内核及游戏版本有关。局域网联机与金手指目前仅提供给 FC。
+Windows 用户数据位于 %APPDATA%\StarArcade\Flutter。Mac 用户数据位于应用容器的 Library/Application Support/StarArcade/Flutter。BIOS 搜索目录为用户数据中的 system/ps1。
+
+新增内核来源
+https://buildbot.libretro.com/nightly/  获取日期 2026-12-16
+Apple Silicon、Intel Mac 使用通用 dylib，Windows 使用 x64 DLL。授权原文随本目录保存。
+Snes9x  https://github.com/libretro/snes9x
+mGBA  https://github.com/libretro/mgba
+Genesis Plus GX  https://github.com/libretro/Genesis-Plus-GX
+MAME 2003-Plus  https://github.com/libretro/mame2003-plus-libretro
+FinalBurn Neo  https://github.com/libretro/FBNeo
+使用未修改的 Libretro 预编译内核，限非商业用途，完整许可见 FBNeo.txt。
+PCSX-ReARMed  https://github.com/libretro/pcsx_rearmed
+Mac 版 PCSX-ReARMed 使用 e18c57469424764a191275868fa292da5899cb42 对应源码构建，移除了 iOS 专用的即时编译初始化。随附源码、改动与构建脚本。Windows 版为 Libretro 官方预编译包。
+
+GB  ·  使用已有 mGBA 内核。弹球试玩使用上游原始文件，点击后才下载，见 ONLINE.txt。
+PS1  ·  本地镜像的中英文名称参照 Xperia Play 目录中的 PS1 标题。仅用于已导入游戏的名称匹配与搜索，没有收录 APK、游戏镜像、简介或图片。
+https://github.com/cortalo/xperia-play-library/blob/4c2012eca990491141916400ec371dd2c2c4a4f8/games.json

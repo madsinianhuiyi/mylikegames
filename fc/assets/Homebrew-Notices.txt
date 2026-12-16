@@ -1,0 +1,458 @@
+StarArcade · Homebrew credits and licensing
+See Sources.txt for the source of each cartridge.
+
+库博大冒险 · KUBO · CC BY 4.0
+Seiji (2018)
+https://creativecommons.org/licenses/by/4.0/
+License text in Homebrew-CC-BY-4.0.txt
+
+巨山救援 · Mega Mountain · CC BY-SA 4.0
+Original game by @sylviefluff. NES port © 2018 Adrian Makes Games. Music and Pently by Damian Yerrick (@PinoBatch).
+https://creativecommons.org/licenses/by-sa/4.0/
+License text in Homebrew-CC-BY-SA-4.0.txt
+
+果冻消消乐2 · Melojellos 2 · CC BY-SA 4.0
+© 2019 Adrian Makes Games. Additional music and artwork credits on the title screen.
+https://creativecommons.org/licenses/by-sa/4.0/
+License text in Homebrew-CC-BY-SA-4.0.txt
+
+沙漠高尔夫 · NESert Golfing · CC BY 4.0
+Brad Smith, version 1.2. Based on Desert Golfing by Justin Smith.
+https://creativecommons.org/licenses/by/4.0/
+License text in Homebrew-CC-BY-4.0.txt
+
+机械忍者攀登 · Robo-Ninja Climb · CC BY-NC-ND 3.0
+© 2017 Nathan Tolbert, Bite the Chili Productions. Character by Chris Hildenbrand. Computer font by WhoaMan.
+https://creativecommons.org/licenses/by-nc-nd/3.0/
+License text in Homebrew-CC-BY-NC-ND-3.0.txt
+Background graphics: Omega Team by surt
+https://opengameart.org/content/omega-team
+https://creativecommons.org/licenses/by/3.0/
+Modified to fit game palette, nes layout, etc
+
+Computer Font: By WhoaMan
+http://forums.nesdev.com/viewtopic.php?f=2&t=10284
+
+Robo-Ninja character by Chris Hildenbrand
+
+星际竞速 · Spacey McRacey · CC BY-NC-ND 3.0
+© 2017 Nathan Tolbert, Bite the Chili Productions.
+https://creativecommons.org/licenses/by-nc-nd/3.0/
+License text in Homebrew-CC-BY-NC-ND-3.0.txt
+-----------------------
+
+All source code Copyright 2017 by Nathan Tolbert,
+unless otherwise noted in header files. 
+
+Ship Graphics:
+http://opengameart.org/content/1616-ship-collection
+by Master484 http://m484games.ucoz.com/
+CC-0
+
+Barrier graphics:
+http://opengameart.org/content/psygen
+by surt  CC-BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+explosions:
+http://opengameart.org/content/explosion-set-1-m484-games
+by Master484 http://m484games.ucoz.com/
+CC-0
+
+bullets
+http://m484games.ucoz.com/index/shoot_39_em_up_gfx/0-38
+by Master484
+
+Music:
+Highway Slaughter, City of Iron, Frigid Triumph
+ozzed.net
+
+background
+http://opengameart.org/content/metroid-like
+by chipmunk
+http://static.opengameart.org/OGA-BY-3.0.txt
+
+自制游戏大乱斗 · Super Homebrew War · CC BY-NC-ND 3.0
+Nathan Tolbert, Bite the Chili Productions. Additional credits in game.
+https://creativecommons.org/licenses/by-nc-nd/3.0/
+License text in Homebrew-CC-BY-NC-ND-3.0.txt
+
+雪莉的魔靴 · Bootèe · CC BY-NC-SA 3.0
+© 2018 The Mojon Twins. Powered by MT Engine MK1 NES, NESlib by Shiru. Music by Davidian.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+The Mojon Twins attribution and terms are reproduced below.
+
+女神雪莉 · Cheril the Goddess · CC BY-NC-SA 3.0
+© 2017 The Mojon Twins. Powered by MT Engine MK1 NES. na_th_an, Davidian, Anjuel and Shiru.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+The Mojon Twins attribution and terms are reproduced below.
+
+记忆翻牌屋 · Concentration Room · GPL-3.0-or-later with iNES redistribution exception
+© 2010 Damian Yerrick. Exact iNES copy, version 0.02a.
+© 2010 Damian Yerrick <croom@pineight.com>
+
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved. This file is offered as-is, without any warranty.
+
+The accompanying program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License, version 3 or later. As a special exception, you may copy and distribute exact copies of the program, as published by Damian Yerrick, in iNES or UNIF executable form without source code.
+
+This product is not sponsored or endorsed by Nintendo, Ravensburger, Hasbro, Mattel, Quaker Oats, NBCUniversal, GameTek, or Apple.
+
+https://github.com/pinobatch/croom-nes
+
+星星收集者 · Driar · CC BY-NC 3.0
+© 2012 David Eriksson and Stefan Adolfsson.
+https://creativecommons.org/licenses/by-nc/3.0/
+
+云端下落 · Falling · MIT
+© 2018 tragicmuffin (Jesse Williams).
+MIT License
+
+Copyright (c) 2018 tragicmuffin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+极速方程式 · F-FF · MIT
+© 2018 Pubby.
+MIT License
+
+Copyright (c) 2018 Pubby
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+月球防线 · Lunar Limit · MIT
+© 2017 Pubby.
+MIT License
+
+Copyright (c) 2017 Pubby
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+雪莉的噩梦 · Miedow · CC BY-NC-SA 3.0
+© 2018 The Mojon Twins. na_th_an, Davidian, Anjuel and Zemman. Powered by NESlib by Shiru.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+The Mojon Twins attribution and terms are reproduced below.
+
+沙漠巴士 · NESertBus · CC BY-SA 4.0
+© 2017 Thomas Woods (Redslash12).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+拉尔夫4 · Ralph 4 · MIT
+© 2016 pubby. Music by MovieMovies1.
+MIT License
+
+Copyright (c) 2016 pubby
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+机器人找猫咪 · Robot Finds Kitten · zlib
+© 2014, 2017 Damian Yerrick. Based on the original by Leonard Richardson.
+Copyright 2014 Damian Yerrick
+
+The zlib License
+================
+
+Copyright (c) 2017 Damian Yerrick
+
+This software is provided 'as-is', without any express or implied warranty. In
+no event will the authors be held liable for any damages arising from the use of
+this software.
+
+Permission is granted to anyone to use this software for any purpose, including
+commercial applications, and to alter it and redistribute it freely, subject to
+the following restrictions:
+
+1.  The origin of this software must not be misrepresented; you must not claim
+    that you wrote the original software. If you use this software in a product,
+    an acknowledgment in the product documentation would be appreciated but is
+    not required.
+
+2.  Altered source versions must be plainly marked as such, and must not be
+    misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
+
+https://github.com/pinobatch/rfk-nes
+
+星际突围 · Star Evil · MIT
+© 2018 Pubby.
+MIT License
+
+Copyright (c) 2018 Pubby
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+超级平台对决 · Super Tilt Bro · WTFPL-2.0
+Sylvain Gadrat (sgadrat). Additional credits in game.
+DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+                    Version 2, December 2004
+
+ Copyright (C) 2004 Sam Hocevar <sam@hocevar.net>
+
+ Everyone is permitted to copy and distribute verbatim or modified
+ copies of this license document, and changing it is allowed as long
+ as the name is changed.
+
+            DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE
+   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
+
+  0. You just DO WHAT THE FUCK YOU WANT TO.
+
+超级乌沃尔 · Super Uwol · CC BY-NC-SA 3.0
+© The Mojon Twins. Powered by NESLIB by Shiru. Anjuel, na_th_an, Davidian and Zemman.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+The Mojon Twins attribution and terms are reproduced below.
+
+家具争夺战 · RHDE Furniture Fight · GNU All-Permissive variant
+Damian Yerrick, v0.07.
+The demo is distributed under the following license, based on the
+GNU All-Permissive License:
+
+> Copyright 2011-2016 Damian Yerrick
+> 
+> Copying and distribution of this file, with or without
+> modification, are permitted in any medium without royalty provided
+> the copyright notice and this notice are preserved in all source
+> code copies.  This file is offered as-is, without any warranty.
+
+手速大挑战 · MashyMashy · MIT
+© 2016 mitch3b.
+MIT License
+
+Copyright (c) 2016 mitch3b
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+小镇保卫战 · Thwaite · GPL-3.0-or-later
+© 2011–2012 Damian Yerrick, v0.04. Source and license in Thwaite-v0.04-source.zip.
+Complete corresponding source, build instructions and GPLv3 text are included in Thwaite-v0.04-source.zip.
+
+The Mojon Twins · Bootèe, Cheril the Goddess, Miedow, Super Uwol
+You must observe the terms below when using MK2 or any of our engines or source code (save for MK1/la Churrera; read more at http://www.mojontwins.com/juegos_mojonos/la-churrera-english/ ), or when using our graphics, ideas, storylines, characters, music, sounds, illustrations, etc., i.e. ANY OF OUR CREATIVE WORK
+
+All the content on this site, and all of our creative work, including source code, are licensed under Creative Commons 3.0 Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0.)
+
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+This means you can freely:
+
+– Copy, distribute and transmit our work.
+– Transform our work.
+– Create products derived from our work.
+
+You may do so under the following terms:
+
+Attribution — You must attribute the work in the manner specified by the Mojón Twins (but not in any way that suggests that they endorse you or your use of the work.) In this case, we only ask that you include the text “Powered by La Churrera” or “Powered by MK2” (as applicable) or that you include the logo included in the file logo.png in the game’s loading screen and cover art.
+
+NonCommercial — You may not use this material for commercial purposes.
+
+Share Alike — If you alter or transform this work, or generate any work derived from it, you can only distribute your derived work under a license identical to this one.
+
+Understanding that:
+
+Disclaimer — Some of these conditions may not be applicable if you obtain explicit permission from the Mojón Twins.
+
+Notice — When reusing or distributing the work, you need to clearly specify the terms in its license.
+
+In a nutshell
+
+– The games you make must be released under an equivalent CC license. If you want to release your games under a different kind of license, you must contact us to get permission. This applies specially to the manufacturing of physical copies (see below.)
+
+– You must include “Powered by la Churrera” or “Powered by MK2” or “Powered by ENGINE-NAME” as applicable, or the corresponding logo on the loading screen and cover art. This is easy for you, and will benefit all of us.
+
+About physical copies
+
+– Private physical copies: You may record a game on tape, CD, DVD, floppy disk or cartridge for your own personal use.
+– Promotional physical copies: You may record a game on tape, CD, DVD, floppy disk or cartridge to give away to your friends paying for all expenses yourself.
+– Physical copies for sale (including crowdfunding rewards and any activity involving economic transactions): It depends on the product, but in any case, the best practice is always give us a shout and ask.
+
+云之冒险 · Yun · LGPL-3.0
+The Mojon Twins, Yun v5. Powered by MT MK2 NES. Concept by na_th_an, Anjuel, Zemman and Davidian. Code, music and graphics by na_th_an.
+Unmodified ROM. Corresponding source in MojonTwins-source.zip under yun/. See Homebrew-LGPL-3.0.txt and Homebrew-GPL-3.0.txt.
+
+头盔中士训练日 · Sgt. Helmet - Training Day · LGPL-3.0
+The Mojon Twins, Sgt. Helmet’s Training Day. Powered by MT Engine MK1 NES v0.1 and NESlib by Shiru. Music by Davidian.
+Unmodified ROM. Corresponding source in MojonTwins-source.zip under MK1_NES/. See Homebrew-LGPL-3.0.txt and Homebrew-GPL-3.0.txt.
+
+Additional homebrew games · local collection
+Chinese library titles and search aliases were added locally. The images are emulator screenshots.
+This collection contains user-provided works and works limited to non-commercial use. No blanket permission to publish the package is implied.
+
+疯狂巫师 · The Mad Wizard
+Sly Dog Studios / Robert L. Bryant. Built from the user-supplied madwizard-master files with ca65 and ld65 (cc65 V2.19), using POSIX path separators. No separate permission for redistribution verified.
+https://github.com/SlyDogStudios/madwizard
+
+The Mojon Twins · Powered by MT Engine MK1 NES / AGNES · NESlib by Shiru
+Unmodified release files from the user-provided MK1_NES-master/examples folder. Lala Prologue is an unfinished playable prototype.
+作家雪莉 · Cheril the Writer · cheril_the_writer.nes
+切曼大作战 · Che-Man · che-man.nes
+古墓推石阵 · Cadàveriön · cadaverion.nes
+太空特工帕科 · Jet Paco · jet_paco.nes
+拉拉序章 · Lala Prologue · lala_prologue.nes
+极速飞环 · Espitene · espitene.nes
+森林雪莉 · Cheril of the Bosque · cheril_of_the_bosque.nes
+雪莉历险记 · Cheril Perils Classic · cheril_perils_classic.nes
+雪莉的镜像世界 · D'veel'ng · d'veel'ng.nes
+https://github.com/mojontwins/MK1_NES/tree/ec3fbccda9d8ca93e993568c03ba20d7d1570fb5/examples
+Engine under LGPL-3.0, game assets described as donationware. See MK1-examples-source.zip, Homebrew-LGPL-3.0.txt and Homebrew-GPL-3.0.txt.
+
+阿巴波尔骑士重制版 · Sir Ababol Remastered
+The Mojon Twins. Story by anjuel, maribip and zemman. Original music Romanic by MEKOLA. SFX and NESlib by Shiru. Original cover by kendroock.
+https://www.mojontwins.com/juegos_mojonos/sir-ababol-remastered-edition-nes/
+https://www.mojontwins.com/juegos/mojon-twins--sir-ababol-remaster.nes
+
+我想尿尿 · Wo Xiang Niao Niao
+The Mojon Twins. Concept and story by na_th_an, Anjuel, Zemman and Davidian. Code and graphics by na_th_an. Music and SFX by Davidian. Original cover by Anjuel.
+https://www.mojontwins.com/juegos_mojonos/wo-xiang-niao-niao/
+https://www.mojontwins.com/juegos/mojon-twins--wo-xiang-niao-niao--v1.3e.nes
+
+Mojon Twins website releases above are unchanged. Powered by The Mojon Twins and NESlib by Shiru. CC BY-NC-SA 3.0 for non-commercial use, with attribution and share-alike for adaptations.
+https://www.mojontwins.com/licencia-mt/
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+See Homebrew-CC-BY-NC-SA-3.0.txt.
+
+赛博过山车 · Cybercoaster · CC BY 4.0
+Clockwork Cats (2025). Game design, code and graphics by Fizzer. Music and effects by noby. FamiTone2 by Shiru. Unmodified ROM.
+https://github.com/nesdev-org/homebrew-db/tree/7410c2d3e7cebbea4b4c68fd151c76c4aa46791c/entries/cybercoaster
+https://creativecommons.org/licenses/by/4.0/
+See Homebrew-CC-BY-4.0.txt.
+
+安娜的机械迷城 · Annalog · GPL-3.0-or-later
+Matthew D. Steele, music by Matthew D. Steele and Jon Moran. Built with make out/annalog.nes.
+https://github.com/mdsteele/annalog/tree/f4600b7dcd4d4d3e32644e99160b0630956fabf6
+See Annalog-source.zip and Homebrew-GPL-3.0.txt.
+
+密码大师 · Codemaster · GPL-3.0
+Daniel Vukelich. Original Game/ROM/CodeMaster_Main.nes from the author's repository.
+https://github.com/DanielVukelich/Codemaster-NES-homebrew/tree/db5405b2860af7f6238dca13f398c505f4a4529d
+See Codemaster-source.zip and Homebrew-GPL-3.0.txt.
+
+松鼠诺瓦 · Nova the Squirrel · GPL-3.0-or-later code and CC BY-NC-SA 4.0 assets
+NovaSquirrel. Non-commercial use. Built from source and the author's precompressed game data with ca65 and ld65. No changes to game assets.
+https://github.com/NovaSquirrel/NovaTheSquirrel/tree/0ed2ad1775136d3c03ca80c7986e6dc7dff60cff
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+See NovaTheSquirrel-source.zip, Homebrew-CC-BY-NC-SA-4.0.txt and Homebrew-GPL-3.0.txt.
+
+双人爆破小队 · Double Action Blaster Guys · zlib and GPL-3.0-or-later components
+NovaSquirrel. Built with ca65 and ld65 from the author's unmodified source. Damian Yerrick wrote the GPL-3.0-or-later audio modules (music.s, sound.s) and the math and unpacking routines. See DABG-source.zip for all sources and individual notices, Homebrew-GPL-3.0.txt for the GPL and Homebrew-Notices.txt for the zlib notice.
+https://github.com/NovaSquirrel/DABG/tree/4bc2dc812c1216319eb01ce0b2a35344c060e262
+
+NovaSquirrel requests that these two games not be used in AI-assisted projects, public bundles or promotions. Review the author's current README files before any public release.
+
+The zlib License
+================
+
+Copyright (c) 2012-2014 NovaSquirrel
+
+This software is provided 'as-is', without any express or implied warranty. In
+no event will the authors be held liable for any damages arising from the use of
+this software.
+
+Permission is granted to anyone to use this software for any purpose, including
+commercial applications, and to alter it and redistribute it freely, subject to
+the following restrictions:
+
+1.  The origin of this software must not be misrepresented; you must not claim
+    that you wrote the original software. If you use this software in a product,
+    an acknowledgment in the product documentation would be appreciated but is
+    not required.
+
+2.  Altered source versions must be plainly marked as such, and must not be
+    misrepresented as being the original software.
+
+3.  This notice may not be removed or altered from any source distribution.

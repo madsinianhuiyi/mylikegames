@@ -1,0 +1,560 @@
+星火游戏厅 · 在线游戏来源
+
+本版保留内置游戏。下列 133 项仅预置名称、版本、校验信息及原站地址。首次获取文件时才会联网。
+在游戏大厅选择「在线游戏」，选择平台或输入中英文标题搜索。
+
+「可直下」共 110 项。单击卡片后从 GitHub 上游文件或作者的 Release 下载，卡带按版本、长度与 Git 文件哈希校验，光盘包使用作者发布页提供的 SHA-256 校验。无需预先下载全部游戏。
+「原站下载」共 23 项。游戏厅打开原站页面，按页面要求确认用途或选择 PS1 版本，完成后游戏厅自动接收并载入。网页不可用时仍可选择文件导入。只接受对应游戏的 ZIP 或配套光盘文件。
+所有在线游戏均由用户按需从原站获取，软件没有收录这些游戏文件。Retrobrews 仅允许其仓库直接提供文件。使用和分享请遵循各原站及作者说明。
+街机请在 MAME 官网亲自勾选仅限非商业使用，再点击下载。官方 ZIP 与 MAME 2003-Plus 不同版本可能不兼容。
+PS1 压缩包自动提取光盘。单独提供音轨的游戏请下载 CUE 与 BIN。仅有 PS-X EXE 的作品在模拟器中载入。
+「已下载」中的文件副本可离线游玩。移除缓存不会移除存档、收藏或最初导入的文件。
+
+GBA 游戏库 https://github.com/gbadev-org/games 与 https://github.com/retrobrews/gba-games
+MD 游戏库 https://github.com/retrobrews/md-games
+MAME 官网 https://www.mamedev.org/roms/
+其他开源作品与作者信息见下方逐项链接。Anguna 与 Clay Shooter 的原始说明附在本目录的 original-*.txt 文件中。
+
+
+GBA  ·  59 项
+
+安古纳地牢 / Anguna / Nathan Tolbert, Chris Hildenbrand
+点击下载  ·  作者允许原版免费分发，附原始说明
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/anguna.gba
+
+爆破竞技场 / Blast Arena Advance / Mathew Carr
+点击下载  ·  MIT
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/blastarenaadvance.gba
+
+掌机战棋 / Gba Tactics / Davgav
+点击下载  ·  GPL
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/gbatactics.gba
+
+方块陷阱 / Blocktrap / Francois Pessaux
+点击下载  ·  作者允许免费个人使用
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/blocktrap.gba
+
+飞碟挑战 / Clay Shooter / Jim Bagley
+点击下载  ·  免费软件，附作者说明及主页
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/clayshooter.gba
+
+拼块乐园 / Pnakys / Torlus
+点击下载  ·  Public Domain
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/pnakys.bin
+
+布塔诺战机 / Butano Fighter / GValiente
+点击下载  ·  Zlib（代码），素材见作者说明
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/butano-fighter/butano-fighter.gba
+
+节奏兽 / BeatBeast / Multiple authors
+点击下载  ·  MIT
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/afska_beat-beast/files/BeatBeast_jam.gba
+
+方块城空袭 / Attack on Voxelburg / nuclear
+点击下载  ·  GPL-3.0
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/attack-on-voxelburg/voxelburg_jam.gba
+
+数字合成2048 / 2048 Advance / Basil Termini
+点击下载  ·  CC0-1.0
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/basil-termini_2048-advance/files/2048_jam.gba
+
+方块除虫记 / BugTris / NotImplementedLife
+点击下载  ·  GPL-3.0
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/bugtris/Bugtris.gba
+
+猫咪的一天 / Feline / Jono Shields
+点击下载  ·  MIT
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/feline/feline.gba
+
+银河远征 / Galactic Quest / origamiscienceguy
+点击下载  ·  GPL-3.0-only
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/origamiscienceguy_galactic-quest/files/Galactic_Quest_jam.gba
+
+太阳守卫 / Solar Guard / Deft Spade
+点击下载  ·  GPL-3.0-only
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/solar-guard/Solar_Guard_GBA_JAM_2021.gba
+
+方格连线 Xniq / xniq / exelotl / Rik / Pyro_Pyro
+点击下载  ·  MIT
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/xniq/xniq-alpha.gba
+
+掌机方块 / GBAtris / John Tsiombikas / Greig Stewart
+点击下载  ·  GPL-3.0-or-later
+https://github.com/gbadev-org/games/blob/fa2a53895c130c37d4a49533f8f28b559b0618a8/entries/gbatris/gbatris.gba
+
+盲跃星际 / Blind Jump / Evan Bowman
+点击下载  ·  GPL
+https://github.com/mechanize-work/gba-eval/blob/e39dc39598968a972ccd173e5c216c3bd6ca6da8/corpus/roms/homebrew/blindjump.gba
+
+牧羊犬塔防 / Collie Defense / GBA Jam
+点击下载  ·  GPL-3.0 / CC BY-SA / CC0
+https://github.com/mechanize-work/gba-eval/blob/e39dc39598968a972ccd173e5c216c3bd6ca6da8/corpus/roms/homebrew/collie-defense.gba
+
+极速赛车3D / Varooom 3D / GValiente
+点击下载  ·  Zlib / CC BY-NC-SA
+https://github.com/mechanize-work/gba-eval/blob/e39dc39598968a972ccd173e5c216c3bd6ca6da8/corpus/roms/homebrew/varooom-3d.gba
+
+好狗狗大冒险 / Goodboy Advance / Exelotl
+点击下载  ·  goodboyadvance.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/goodboyadvance.gba
+
+重力小猪 / Power Pig / Genecyst
+点击下载  ·  powerpig.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/powerpig.gba
+
+超级机翼 / Super Wings / Mukunda Johnson
+点击下载  ·  superwings.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/superwings.gba
+
+企鹅推箱大冒险 / Waimanu - Grinding Block Adventure / Sverx
+点击下载  ·  waimanu.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/waimanu.gba
+
+忍者突袭 / Ninja Sack / Lord Graga
+点击下载  ·  ninjasack.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/ninjasack.gba
+
+狼人传说 / A Werewolf Tale / Genecyst
+点击下载  ·  awerewolftale.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/awerewolftale.gba
+
+天使与地狱 / Holy Hell / Genecyst
+点击下载  ·  holyhell.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/holyhell.gba
+
+喷气背包2 / Jetpack 2 / Mukunda Johnson
+点击下载  ·  jetpack2.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/jetpack2.gba
+
+粒子飞行 / Spout / Alekmaul
+点击下载  ·  spout.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/spout.gba
+
+黑白空间 / Negative Space / Gener Gabasa, Mia
+点击下载  ·  negativespace.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/negativespace.gba
+
+机械人工厂 / Factory Bots / Nicholas Scheltema
+点击下载  ·  factorybots.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/factorybots.gba
+
+星际猎鹰 / Astrohawk / Paul Lay
+点击下载  ·  astrohawk.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/astrohawk.bin
+
+弹球挑战 / Balle / Brunni
+点击下载  ·  balle.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/balle.gba
+
+数织对战 / Battle Picross / Sean Reid
+点击下载  ·  battlepicross.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/battlepicross.gba
+
+飞车过桥 / Bridge Racer / Bootlegger
+点击下载  ·  bridgeracer.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/bridgeracer.gba
+
+圣诞兔方块 / Bunny Xmas / Shen Mansell
+点击下载  ·  bunnyxmas.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/bunnyxmas.gba
+
+字节蛇 / Bytes / Ekid
+点击下载  ·  bytes.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/bytes.gba
+
+清扫大作战 / Cleangame Advance / S. Clarke
+点击下载  ·  cleangameadvance.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/cleangameadvance.gba
+
+代号黑客 / Codename Hacker / Alekmaul, Lobo, Daydream
+点击下载  ·  codenamehacker.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/codenamehacker.gba
+
+碰撞航线 / Collision Course / Donnie Russell
+点击下载  ·  collisioncourse.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/collisioncourse.bin
+
+电梯穿梭 / Elevator / Shen Mansell
+点击下载  ·  elevator.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/elevator.gba
+
+消防员弗雷德 / Fred Firefighter / Lord Graga
+点击下载  ·  fredfirefighter.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/fredfirefighter.gba
+
+六角病毒 / Hexavirus / Alelmaul, Mollusk
+点击下载  ·  hexavirus.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/hexavirus.gba
+
+象形人历险 / Hieroglyphic Man / Shen Mansell
+点击下载  ·  hierogyphicman.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/hierogyphicman.gba
+
+巴纳贝大跳跃 / Jumping Barnabe / Alekmaul
+点击下载  ·  jumpingbarnabe.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/jumpingbarnabe.gba
+
+部落战争 / Klan Wars / Lord Graga
+点击下载  ·  klanwars.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/klanwars.gba
+
+激光棋 / Laser Chess / Russ Prince
+点击下载  ·  laserchess.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/laserchess.bin
+
+羊驼冲刺 / Llamabooost / Lord Graga
+点击下载  ·  llamaboost.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/llamaboost.gba
+
+环路拼图 / Looped / Jason Bullough
+点击下载  ·  looped.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/looped.gba
+
+回环贪吃蛇 / Loop The Loop / Shen Mansell
+点击下载  ·  looptheloop.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/looptheloop.gba
+
+矩阵穿行者 / Matrix Runner / Nicholas Scheltema
+点击下载  ·  matrixrunner.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/matrixrunner.gba
+
+记忆大胃王 / Memory Muncha / Lord Graga
+点击下载  ·  memorymuncha.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/memorymuncha.gba
+
+黑白魔法 / Monochromancy / Nicholas Scheltema
+点击下载  ·  monochromancy.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/monochromancy.bin
+
+地城乱斗 / Moshpit / Shen Mansell
+点击下载  ·  moshpit.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/moshpit.gba
+
+剪刀石头布 / Paper Scissor Rocks / Stian Hole
+点击下载  ·  paperscissorrocks.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/paperscissorrocks.gba
+
+推箱高手 / Push-It / Bootlegger
+点击下载  ·  pushit.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/pushit.gba
+
+圣诞工坊 / Santa'S Sweatshop / Sumiguchi
+点击下载  ·  santassweatshop.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/santassweatshop.gba
+
+草丛贪吃蛇 / Snake In The Grass / Shen Mansell
+点击下载  ·  snakeinthegrass.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/snakeinthegrass.gba
+
+快乐兔消消乐 / Super Happy Bunny Ex [X-Mas Edition] / Shen Mansell
+点击下载  ·  superhappy.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/superhappy.gba
+
+摇摆小子 / Wonkie Guy / Sean Reid
+点击下载  ·  wonkieguy.gba
+https://github.com/retrobrews/gba-games/blob/add86969f1a7a3b9534822a9a015d05ed20a0dcf/wonkieguy.gba
+
+MD  ·  46 项
+
+古塔探险 / Old Towers / RetroSouls
+点击下载  ·  CC BY-NC-SA 4.0
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/oldtowers.bin
+
+天蝎节拍 / Scorpion Illuminati / MoonWatcherMD
+点击下载  ·  Artistic License
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/scorpionilluminati.bin
+
+字符大战 / ASCII WAR / ComradeOj
+点击下载  ·  仅限免费使用
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/asciiwar.bin
+
+破壳行动 / Break An Egg / Dr. Ludos
+点击下载  ·  作者声明为免费软件
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/breakanegg.bin
+
+疯狂驾驶员 / Crazy Driver / M-374 LX
+点击下载  ·  允许免费使用，禁止销售
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/crazydriver.bin
+
+错误冲刺 / Error Rush / ComradeOj
+点击下载  ·  署名，非商业用途
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/errorrush.bin
+
+淘金节拍 / Gold Rush / Andy Grind
+点击下载  ·  MIT
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/goldrush.bin
+
+重力翻转猪 / Gravity Pig / ComradeOj
+点击下载  ·  非商业用途
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/gravitypig.bin
+
+迷你星球 / Miniplanets Remix / Javier Degirolmo (Sik)
+点击下载  ·  Zlib
+https://github.com/sikthehedgehog/miniplanets/blob/0ac9c395289cc5d0837c96d45e61a27300e8eebc/Miniplanets%20REMIX%20Ver%20%28REV04%29.bin
+
+超能少女计划 / Project MD / Javier Degirolmo (Sik)
+点击下载  ·  projectmd.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/projectmd.bin
+
+重返太空2 / Xump 2: Back in Space / Retroguru
+点击下载  ·  xump2.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/xump2.bin
+
+狂野犀牛 / Rad Rhino / Triger Mountain
+点击下载  ·  radrhino.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/radrhino.bin
+
+独眼巨人格斗 / Two Cyclops - Fight Game / Nemezes Games
+点击下载  ·  twocyclops-fight.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/twocyclops-fight.bin
+
+空中王牌 / Goplanes / DjCouchyCouch
+点击下载  ·  goplanes.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/goplanes.bin
+
+雪莉大冒险 / Mega Cheril Perils / Mojon Twins
+点击下载  ·  mega-cheril-perils.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/mega-cheril-perils.bin
+
+帕皮突击队 / Papi Commando Remix / Studio Vetea
+点击下载  ·  papicommandoremix.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/papicommandoremix.bin
+
+帕皮网球 / Papi Commando Tennis / Studio Vetea
+点击下载  ·  papicommandotennis.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/papicommandotennis.bin
+
+追星者 / Star Chaser / Javier Degirolmo (Sik)
+点击下载  ·  starchaser.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/starchaser.bin
+
+巨龙城堡 / Dragon's Castle / Javier Degirolmo (Sik)
+点击下载  ·  dragonscastle.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/dragonscastle.bin
+
+迷航宇航员 / Astronauta Perdido / Nemezes Games
+点击下载  ·  astroperdido.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/astroperdido.bin
+
+铁拳公主 / Bare Knuckled Princess / OhCarson
+点击下载  ·  bareknuckleprincesss.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/bareknuckleprincesss.bin
+
+轰炸基础城 / Bomb on Basic City / Studio Vetea
+点击下载  ·  bombonbasiccity.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/bombonbasiccity.bin
+
+排弹专家 / BombX / Josh Tari
+点击下载  ·  bombx.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/bombx.bin
+
+瓶中塔防 / BoTTleD - Tower Defense / Cero
+点击下载  ·  bottled.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/bottled.md
+
+极速下压力 / Downforce : Red Hot Princess Carnage / PixelArtM, Pocket_Lucho, ManuTrigger, DavidBonus
+点击下载  ·  downforce.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/downforce.bin
+
+玻璃粉碎者 / Glass Breaker / Tmeeco co.(TM)
+点击下载  ·  glassbreakermd.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/glassbreakermd.bin
+
+格里尔的任务 / Griels Quest for the Holy Porron / MoonWatcherMD
+点击下载  ·  grielsquest.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/grielsquest.bin
+
+先锋战舰 / Headship with Lasers / Nemezes Games
+点击下载  ·  headship.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/headship.bin
+
+废品机器人 / Junkbots / Moon Watcher, Bitslap
+点击下载  ·  junkbots.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/junkbots.bin
+
+穆尔西亚阴谋 / Leovigildo's Murcian Conspiracy / 1985 Alternativo
+点击下载  ·  leomurconspiracy.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/leomurconspiracy.bin
+
+数字合并大师 / Megamindtris / 1985 Alternativo
+点击下载  ·  megamindtris.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/megamindtris.bin
+
+超级小队对决 / Mega Squad Advantage / Michael Moffitt
+点击下载  ·  msa.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/msa.bin
+
+汽车破坏王 / Odeio Carros (I hate cars) / Nemezes Games
+点击下载  ·  odeiocarros.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/odeiocarros.bin
+
+蓝企鹅飞行队 / Pingouin Bleu / DjCouchyCouch
+点击下载  ·  pingouinbleu.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/pingouinbleu.bin
+
+粉红企鹅历险 / Pingouin Rose / DjCouchyCouch
+点击下载  ·  pingouinrose.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/pingouinrose.bin
+
+极限平台 / Plataforma Ultimate / Nemezes Games
+点击下载  ·  plataforma-ultimate.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/plataforma-ultimate.bin
+
+公路车手 / Racer / TOF Studio
+点击下载  ·  racer.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/racer.bin
+
+红皇后大暴走 / Red Queen Rampage / Demens Deum
+点击下载  ·  redqueenrampage.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/redqueenrampage.bin
+
+碎颚危机 / Shattering Jaws / MoonWatcherMD
+点击下载  ·  shatteringjaws.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/shatteringjaws.md
+
+独眼巨人双雄 / Two Cyclops (Dois Ciclopes) / Nemezes Games
+点击下载  ·  twocyclops.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/twocyclops.bin
+
+维尔克 / VilQ / AceMan, Axi0maT, tehKaiN
+点击下载  ·  vilq.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/vilq.bin
+
+维尔克大冒险 / VilQ Adventure / AceMan, Axi0maT, Koyot1222 
+点击下载  ·  vilqadventure.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/vilqadventure.bin
+
+暴走企鹅 / Violence Pingouin / DJCC
+点击下载  ·  violencepingouin.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/violencepingouin.bin
+
+虚拟虫 / Virtua Worm / ComradeOj
+点击下载  ·  virtuaworm.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/virtuaworm.bin
+
+虚拟虫2 / Virtua Worm 2 / ComradeOj
+点击下载  ·  virtuaworm2.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/virtuaworm2.bin
+
+威利冲浪 / Wacky Willy Weiner Sausage Surfer / Cr30s, Bjorn
+点击下载  ·  wackywilly.md
+https://github.com/retrobrews/md-games/blob/69799854cb357a252ff5eda173381feb5e81aac5/wackywilly.bin
+
+街机  ·  18 项
+
+罗比地底探险 / Robby Roto / Bally Midway
+原站下载  ·  robby.zip
+https://www.mamedev.org/roms/robby/
+
+格里德利 / Gridlee / Videa
+原站下载  ·  gridlee.zip
+https://www.mamedev.org/roms/gridlee/
+
+迷宫战车 / Targ / Exidy
+原站下载  ·  targ.zip
+https://www.mamedev.org/roms/targ/
+
+迷宫追击 / Spectar / Exidy
+原站下载  ·  spectar.zip
+https://www.mamedev.org/roms/spectar/
+
+工地大作战 / Hard Hat / Exidy
+原站下载  ·  hardhat.zip
+https://www.mamedev.org/roms/hardhat/
+
+极速追逐 / Crash / Exidy
+原站下载  ·  crash.zip
+https://www.mamedev.org/roms/crash/
+
+机器人保龄球 / Robot Bowl / Exidy
+原站下载  ·  robotbwl.zip
+https://www.mamedev.org/roms/robotbwl/
+
+铁路调度员 / Side Track / Exidy
+原站下载  ·  sidetrac.zip
+https://www.mamedev.org/roms/sidetrac/
+
+空中回旋 / Looping / Venture Line
+原站下载  ·  looping.zip
+https://www.mamedev.org/roms/looping/
+
+外星竞技场 / Alien Arena / Duncan Brown
+原站下载  ·  alienar.zip
+https://www.mamedev.org/roms/alienar/
+
+跷跷板大挑战 / Teeter Torture / Exidy
+原站下载  ·  teetert.zip
+https://www.mamedev.org/roms/teetert/
+
+胜利号 / Victory / Exidy
+原站下载  ·  victory.zip
+https://www.mamedev.org/roms/victory/
+
+星际火力 / Star Fire / Exidy
+原站下载  ·  starfire.zip
+https://www.mamedev.org/roms/starfire/
+
+马戏团 / Circus / Exidy
+原站下载  ·  circus.zip
+https://www.mamedev.org/roms/circus/
+
+高空跳伞 / Rip Cord / Exidy
+原站下载  ·  ripcord.zip
+https://www.mamedev.org/roms/ripcord/
+
+深海对决 / Fire One / Exidy
+原站下载  ·  fireone.zip
+https://www.mamedev.org/roms/fireone/
+
+电视问答 / Fax / Exidy
+原站下载  ·  fax.zip
+https://www.mamedev.org/roms/fax/
+
+赛车马球 / Car Polo / Exidy
+原站下载  ·  carpolo.zip
+https://www.mamedev.org/roms/carpolo/
+
+PS1  ·  9 项
+
+蜜蜂大冒险 / BuzzyBee / NDR008
+点击下载  ·  buzzybee.psx
+https://github.com/NDR008/BuzzyBee/blob/547b08534bfc21e7fc029bad9681e83081fd4867/BuzzyBee.ps-exe
+
+弹珠破砖 / PSX Breakout / NDR008
+点击下载  ·  psxbreakout.psx
+https://github.com/NDR008/psxBreakout/blob/b74978a9de992f7c1156ef5c100e4a1e5c335deb/cs50x.ps-exe
+
+诺蒂斯方块 / Nortis / jbreckmckye
+点击下载  ·  nortis.cue
+https://github.com/jbreckmckye/nortis/releases/tag/build
+
+林中小屋 / UnGame / Jarwesbub
+点击下载  ·  ungame.cue
+https://github.com/Jarwesbub/un-game-psx-demo/releases/tag/v1.1.1
+
+冰原企鹅 / Penguins / achrostel
+原站下载  ·  penguins.cue
+https://achrostel.itch.io/penguins-ss25
+
+菲茨杰拉德在哪 / Where in the Pils Is Fitzgerald? / Zhamul & borbware
+原站下载  ·  fitzgerald.cue
+https://zhamul.itch.io/where-in-the-pils-is-fitzgerald-ps1
+
+烟雾桑拿房 / Sauna / Zhamul
+原站下载  ·  sauna.cue
+https://zhamul.itch.io/sauna
+
+高塔挑战 / Stack a Tower / Laluigi
+原站下载  ·  stacktower.cue
+https://luigiwuigi.itch.io/stack-a-tower-psx-gba
+
+月球合成8192 / Loonies 8192 / thp
+原站下载  ·  loonies.cue
+https://thp.itch.io/loonies-8192
+
+GB  ·  1 项
+
+弹球试玩 / Paddle Demo / lihangyun
+点击下载  ·  作者在 README 中标为公共领域。使用方向键移动挡板。
+https://github.com/lihangyun/retro-emu/tree/8d4ceea21ac7a6c58d2e676e63593d51b4d2fd41
+https://github.com/lihangyun/retro-emu/blob/8d4ceea21ac7a6c58d2e676e63593d51b4d2fd41/roms/paddle-demo.gb
