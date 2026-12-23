@@ -66,7 +66,7 @@ void main() {
         isTrue,
       );
       expect(lib.classics.where((g) => g.canImport), hasLength(476));
-      expect(lib.games, hasLength(604));
+      expect(lib.games, hasLength(685));
       expect(lib.online, hasLength(133));
       List<String> ids(String query) =>
           lib.classics.where((g) => g.matches(query)).map((g) => g.id).toList();
@@ -168,7 +168,7 @@ void main() {
         lib.classics.where((g) => g.matches('kovassg.zip')).single.id,
         'kovshxas',
       );
-      expect(lib.classics.expand((g) => g.fbneo.keys), hasLength(37));
+      expect(lib.classics.expand((g) => g.fbneo.keys), hasLength(117));
       expect(lib.classics.expand((g) => g.mame.keys), hasLength(1504));
       expect(lib.classicFiles['kof97pls.zip']!.title, '拳皇 97');
       expect(lib.classicFiles['kf2k2mp.zip']!.title, '拳皇 2002');

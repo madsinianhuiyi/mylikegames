@@ -45,3 +45,112 @@ cortalo/xperia-play-library at 4c2012eca990491141916400ec371dd2c2c4a4f8: game de
 lihangyun/retro-emu at 8d4ceea21ac7a6c58d2e676e63593d51b4d2fd41: paddle-demo.gb is already listed in assets/online.json.
 
 Validation: macOS packaged cores, 6000 frames per selected game, changing frames, audio, a fresh load and saved state restoration with identical subsequent output. This is a startup and state test, not a full playthrough. Windows runtime has not been retested for these additions.
+
+StarArcade - 2026-12-23 arcade additions
+
+12 additional arcade titles. Game ZIP bytes are unchanged; artwork is captured from the packaged FBNeo core.
+Game files:
+https://github.com/while-coder/arcade-roms/tree/19f0995b953de7dff6e0e00ad88b2059532f654c/roms
+
+Each line: file | SHA-1 | core | snapshot round trip on macOS
+wof.zip | E17C9DB06A41AFE53BF822E31F7705B9B5ACC81B | FBNeo | passed
+captcomm.zip | 4FEE9049CCC01C641D3E907614B56D488A839749 | FBNeo | passed
+knights.zip | 823580B8BC6DC11F7C791C13589E9778C3C63657 | FBNeo | passed
+kod.zip | 3FD2525937DE5007C577EDE90F848B847D9C440E | FBNeo | passed
+ffight.zip | B7B461F0A69542CA3ACCD5E2591D45209BB20DA6 | FBNeo | passed
+sf2.zip | A19293160623F319C19B7DCECDF50516BBEE8B9F | FBNeo | passed
+strider.zip | 7A084F03DF273F73E23CC6451C82249244F0C273 | FBNeo | passed
+1941.zip | 936E8BEB89CA98F1B0CC471A6DBE5243E28F1F44 | FBNeo | passed
+unsquad.zip | 72779254F201ABD88C9609F4ED0CAE2F4D7E07FF | FBNeo | passed
+mtwins.zip | 05E9346FEF969F896CE50D65AC57FA5EB1042F96 | FBNeo | passed
+3wonders.zip | 5311BB3E90FE1F3C4AFD0B4ED04AED1E51121372 | FBNeo | passed
+mercs.zip | CBC72E46E93660D988529B5EBEE85BE9177C9A58 | FBNeo | passed
+
+Validation: 4800 frames per game through desktop/multi.c, changing frames, nonzero audio, fresh core load and saved-state restoration with identical subsequent output. Every required ROM CRC is present, and the generated driver metadata is checked against the packaged Windows core. Windows runtime has not been tested for these additions.
+Search the library for: 街机新收录.
+The previous copyright and redistribution notice also applies to these game files.
+
+StarArcade - 2026-12-23 bulk arcade additions
+
+69 additional unique arcade titles. Game and BIOS ZIP bytes are unchanged; artwork is captured from the packaged FBNeo core.
+Repositories:
+https://github.com/marlon-santana/roms-retro-arcade/tree/eb2bc0cd92b14619d4666af30cc614673fe1e3b4
+https://github.com/marlon-santana/roms-retro-neogeo/tree/58c713c04b36e008be69a3fcc48fcdf74fb2e750
+https://github.com/while-coder/arcade-roms/tree/19f0995b953de7dff6e0e00ad88b2059532f654c
+
+Each line: file | SHA-1 | repository | core | snapshot round trip on macOS
+baddudes.zip | AF86E9AB04EB86438C288BFEA6BF12269A8F21B0 | marlon-santana/roms-retro-arcade | FBNeo | passed
+btime2.zip | 20A343E4C05D360F488E933314D0B2D0ADC9E16F | marlon-santana/roms-retro-arcade | FBNeo | passed
+kungfum.zip | BA19DA35BB1DB491761924161751A17CB7B6FF0B | marlon-santana/roms-retro-arcade | FBNeo | passed
+lwings.zip | 75124AEF4F5F010397E5E0F3228D46ABB4D523AD | marlon-santana/roms-retro-arcade | FBNeo | passed
+savgbees.zip | D4D4D74EBC609691153E42E628F0A30F55F7D201 | marlon-santana/roms-retro-arcade | FBNeo | passed
+sectionz.zip | 89BEC5D4C96F858E9B7E5F63E6B4CFF8900E6D8E | marlon-santana/roms-retro-arcade | FBNeo | passed
+2020bb.zip | BC5CAC4D6D7FD4623EF0D9EAFC9F8D0C789B9749 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+alpham2.zip | 90B1D2F066AB3D46BDAEB3EBCCB2FE6FF5571B7F | marlon-santana/roms-retro-neogeo | FBNeo | passed
+aof.zip | 1A168BF18DAA79FAC7E6B4DEB5FEAE7F572D0541 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+aof2.zip | 565D1E93ECA327984B809ED8E5BAB7C495C4AE50 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+aof3.zip | 8458CA66AC55F1F14394F07802D005388296D7C2 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+bstars2.zip | 2C48C060606714A22E4D3127F9811AC6CA97F135 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+burningf.zip | A429DBCEABF1B1B79A76AFD159B61F3F2C5B17C3 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+doubledr.zip | 26C1B5E69D058D96D3CA78310CB90F48DF9133F1 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+fatfursp.zip | 5937ACA6A04B5A1FC96D8D3FD902E021964A74CF | marlon-santana/roms-retro-neogeo | FBNeo | passed
+fatfury1.zip | 5FA6F74B7D313ECEECF1DD0AF5AD05987F7E42C3 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+fatfury3.zip | 336566AF75E2C4D66E53B7850EC661B0711B0F3E | marlon-santana/roms-retro-neogeo | FBNeo | passed
+garou.zip | 8D05D98BF273099FB044CD930248CDC21B10E854 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+gpilots.zip | 25F799B1B5B8E371C0D84EC25CE234EF6716BCEC | marlon-santana/roms-retro-neogeo | FBNeo | passed
+kof2003.zip | E896FA5A158053C308C9315ACB8BC3EB8923D3E8 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+kizuna.zip | 0AD4B935711AB49476EFB0582CB129EDFEFD93A7 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+kof94.zip | 46DC8E168D20E6807943D43C59071DFC465B9089 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+kof95.zip | 0E59BB08494F982A8B2AE485EDC4131A17B2C605 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+kof96.zip | 7066BC6776F23FE24FE07662B892B091DE2173A9 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+lastblad.zip | 790CECDCF76A72593CB1E26849DF633142AFBAED | marlon-santana/roms-retro-neogeo | FBNeo | passed
+lastbld2.zip | F6EFEB91FE2DE6C7A2ABC48F13A609560526571A | marlon-santana/roms-retro-neogeo | FBNeo | passed
+lresort.zip | F758E45B09354D175660F3257FDF0E1B05A13D73 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+magdrop2.zip | 8D3760D670BC24EE269B232EF796E9DBFAB53696 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+magdrop3.zip | 22F208901B8414A5413A845018DC6AB8E517E464 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+maglord.zip | E9F8FF30E5126256AC05240349A5E476835D8290 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+mutnat.zip | 5DC95395FA1C38A4F090E1EF875BAE2988342502 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+nam1975.zip | A8C40D826EA7D387CF90E316E4BA3358699D9564 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+ninjamas.zip | 2250EAA7FE5048BF914F602101924CFC66EB6C1D | marlon-santana/roms-retro-neogeo | FBNeo | passed
+pbobbl2n.zip | 73EF3CCCDA8E317B6AC179B511D2FAAFA4710BCC | marlon-santana/roms-retro-neogeo | FBNeo | passed
+pbobblen.zip | C55C44FFB1EE3165235A1B568A5918245509F31C | marlon-santana/roms-retro-neogeo | FBNeo | passed
+rbff1.zip | 61DEA78FECC71F71D13842EDB21506CB6A6A1FF9 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+rbff2.zip | 506185730F73B4718598CE9FF69F844051105789 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+rbffspec.zip | 1E0479254090F31846EAB70EAD669BED10E925AA | marlon-santana/roms-retro-neogeo | FBNeo | passed
+roboarmy.zip | DB6BAF11801EF785EC3EAF7F6AF200172F86A6AA | marlon-santana/roms-retro-neogeo | FBNeo | passed
+s1945p.zip | 6E4F4CD12DEB5EC6B7196016D3B0BA2267560685 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsh5sp.zip | F561B7F92D847D9A65B5D065AD03AAD6AA231E2B | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsho.zip | 63F9864700B37B6E473E484B8D8866975E773571 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsho2.zip | 1CBBFB71D6689DFE671C00E9EC5A79794FB0BC48 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsho3.zip | A00229818720F75D73D89D8C26FC1D78CE2A4F2E | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsho4.zip | 6F42211097DC88BE8758FBA356B20BB98A848663 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+samsho5.zip | 6F5290A6C17647D9B52A2911A4B466E15417C9B5 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+savagere.zip | 95991455B7E1AB75B7172FB31BA22896ED1BEB87 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+sengoku.zip | 652C7AE86FCF324A4F29E02548D71C0014B5031C | marlon-santana/roms-retro-neogeo | FBNeo | passed
+sengoku2.zip | F2CF27CBEEDE2222BA5B9FF6818FDD31E797347D | marlon-santana/roms-retro-neogeo | FBNeo | passed
+shocktr2.zip | A482D5A67C559E50A93D12C6E6FA0D6796C71685 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+ssideki.zip | 42B4BA36F7A2BF1F99F3776C3F6003648A82D9F5 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+ssideki2.zip | AD9BFF70A636677EF669FB07B9DAA48191E28F05 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+ssideki3.zip | FE1E16258FF822A36EC1AA7422B4B2730097957A | marlon-santana/roms-retro-neogeo | FBNeo | passed
+ssideki4.zip | 34EEF51A9CBE0ADDB4F342FD871C101EB69D50A3 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+svc.zip | 7D0E928EA894D07A3EA3D9F8BE4E00D571A92C13 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+tophuntr.zip | E16C48EB74E8C9B7EEDBE642B0602F5435568E1A | marlon-santana/roms-retro-neogeo | FBNeo | passed
+twinspri.zip | 10C3E8827D19B9F8AC1A1199EE87F70357127BAA | marlon-santana/roms-retro-neogeo | FBNeo | passed
+wh1.zip | 03586DD184EA519A12752D6753F3751D3D9BAE19 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+wh2.zip | 86D21D8850297CE6CB951C924FED127575367AC0 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+whp.zip | 80D4B25642B2C287B10DA53EE84DDDE578B2AA9F | marlon-santana/roms-retro-neogeo | FBNeo | passed
+wjammers.zip | A8C777D34082282F04571F9238390CFE47F5EEA9 | marlon-santana/roms-retro-neogeo | FBNeo | passed
+cawing.zip | F9DCF8E6B8BFF324BB2360EF4EA0EF63650E0DA7 | while-coder/arcade-roms | FBNeo | passed
+slammast.zip | 70BAB0088EE1F13A13CCA337A1F108FF87B945F5 | while-coder/arcade-roms | FBNeo | passed
+megaman.zip | 32C8CDDE862A7623B26FD84E562A84575934A113 | while-coder/arcade-roms | FBNeo | passed
+msword.zip | DAB80DBC669EFD19996B989DACE85D2ACCE7DFBE | while-coder/arcade-roms | FBNeo | passed
+nemo.zip | 6990BB50109F8313A70C6D019CE56B3DF8EC992D | while-coder/arcade-roms | FBNeo | passed
+pnickj.zip | CC94013EA594302628A88D337F1C2282BD14BCD3 | while-coder/arcade-roms | FBNeo | passed
+sf2ce.zip | B60D0A60BBFAB471195C58D1C576BBA88F0D7B14 | while-coder/arcade-roms | FBNeo | passed
+varth.zip | 7E6307D9C6DA4AD63B33D1552F1D35AC40AF62E3 | while-coder/arcade-roms | FBNeo | passed
+
+55 games use the existing arcade/neogeo.zip BIOS, with its current catalog digest and unchanged bytes.
+Validation: each selected game runs for 4800 frames through desktop/multi.c with changing frames and nonzero audio. A fresh core load restores the captured state and produces identical output after 60 further frames. Required ROM CRCs and sizes match the packaged macOS and Windows FBNeo driver tables. Windows runtime has not been tested for this batch.
+Excluded from the matched candidates: tigeroad and willow (no usable screen during the runtime check), redearth and sfiii2 (fresh-load saved-state output differs). Other source files with missing or incompatible ROM CRCs were not added.
+Search the library for: 街机大扩充.
+The previous copyright and redistribution notice also applies to these game files.

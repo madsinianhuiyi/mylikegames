@@ -44,10 +44,9 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-# Packaged app archives & >100MB emulator core (exceeds Gitee 100MB file limit)
+# Packaged apps and build artifacts
 *.app/
 StarArcade-macOS-604.zip
 windows/StarArcade-Win64-Online.zip
-assets/cores/mac/fbneo_libretro.dylib
 /fc/build/
 /fc/__pycache__/

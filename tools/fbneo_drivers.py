@@ -9,7 +9,16 @@ EXTRA = {
     'kof2002': 'kf2k2mp kf2k2mp2 kf2k2pla kf2k2pls kof10th',
     'kov2nl': 'kov2nl_302cn kov2nl_301cn kov2nl_300cn',
 }
-BOTH = set(('dino kof97 kof98 kof99 kof2000 kof2001 kof2002 kof2003 kov kov2 '
+BOTH = set(('2020bb alpham2 aof aof2 aof3 baddudes bstars2 btime2 burningf cawing '
+            'doubledr fatfursp fatfury1 fatfury3 garou gpilots kizuna kof94 kof95 '
+            'kof96 kungfum lastblad lastbld2 lresort lwings magdrop2 magdrop3 maglord '
+            'megaman msword mutnat nam1975 nemo ninjamas pbobbl2n pbobblen pnickj '
+            'rbff1 rbff2 rbffspec roboarmy s1945p samsh5sp samsho samsho2 samsho3 '
+            'samsho4 samsho5 savagere savgbees sectionz sengoku sengoku2 sf2ce '
+            'shocktr2 slammast ssideki ssideki2 ssideki3 ssideki4 svc tophuntr '
+            'twinspri varth wh1 wh2 whp wjammers '
+            '1941 3wonders captcomm ffight knights kod mercs mtwins sf2 strider unsquad wof '
+            'dino kof97 kof98 kof99 kof2000 kof2001 kof2002 kof2003 kov kov2 '
             'kov2p kovplus kovsh mslug mslug2 mslug3 mslug4 mslug5 mslugx '
             'neobombe punisher sfiii3').split())
 

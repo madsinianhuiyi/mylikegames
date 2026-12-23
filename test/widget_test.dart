@@ -18,7 +18,7 @@ void main(){
     addTearDown(tester.view.resetDevicePixelRatio);
     await tester.pumpWidget(StarArcade(storage: storage,silent:true));
     await tester.pumpAndSettle();
-    expect(find.text('604 款'),findsOneWidget);
+    expect(find.text('685 款'),findsOneWidget);
     await tester.tap(find.text('星标精选'));
     await tester.pumpAndSettle();
     expect(find.text('16 款'),findsOneWidget);

@@ -84,7 +84,7 @@ void main() {
         games.map((g) => g.system).toSet(),
         GameSystem.values.skip(1).where((s) => s != GameSystem.gb).toSet(),
       );
-      expect(games, hasLength(35));
+      expect(games, hasLength(116));
       for (final g in games) {
         debugPrint('Loading ${g.system.label} ${g.title}');
         for (final image in [g.cover, g.preview]) {
@@ -137,7 +137,7 @@ void main() {
         m.close();
       }
     },
-    timeout: const Timeout(Duration(minutes: 3)),
+    timeout: const Timeout(Duration(minutes: 6)),
   );
   test('Local formats and extended input', () async {
     for (final game in lib.games.where((g) => g.system != GameSystem.fc)) {

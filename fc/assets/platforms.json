@@ -839,5 +839,1932 @@
       "GitHub FBA Shuffle"
     ],
     "digest": "569C6A550E450CE996D2E5B8C1C64D37BA51F515"
+  },
+  {
+    "system": "arcade",
+    "title": "三国志Ⅱ · 赤壁之战",
+    "file": "arcade/wof.zip",
+    "driver": "wof.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/wof-cover.png",
+    "preview": "arcade/wof-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Warriors of Fate",
+      "吞食天地2",
+      "吞食天地Ⅱ",
+      "三国志2",
+      "sanguozhi2",
+      "sgz2",
+      "三国志",
+      "三国志赤壁之战",
+      "三国志2赤壁之战",
+      "sanguozhi",
+      "三國志",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "E17C9DB06A41AFE53BF822E31F7705B9B5ACC81B"
+  },
+  {
+    "system": "arcade",
+    "title": "名将",
+    "file": "arcade/captcomm.zip",
+    "driver": "captcomm.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/captcomm-cover.png",
+    "preview": "arcade/captcomm-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Captain Commando",
+      "mingjiang",
+      "mj",
+      "突击队长",
+      "名將",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "4FEE9049CCC01C641D3E907614B56D488A839749"
+  },
+  {
+    "system": "arcade",
+    "title": "圆桌骑士",
+    "file": "arcade/knights.zip",
+    "driver": "knights.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/knights-cover.png",
+    "preview": "arcade/knights-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Knights of the Round",
+      "圆桌武士",
+      "yuanzhuoqishi",
+      "yzqs",
+      "圓桌騎士",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "823580B8BC6DC11F7C791C13589E9778C3C63657"
+  },
+  {
+    "system": "arcade",
+    "title": "龙王战士",
+    "file": "arcade/kod.zip",
+    "driver": "kod.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/kod-cover.png",
+    "preview": "arcade/kod-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Dragons",
+      "longwangzhanshi",
+      "lwzs",
+      "龙王",
+      "龙之王",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "3FD2525937DE5007C577EDE90F848B847D9C440E"
+  },
+  {
+    "system": "arcade",
+    "title": "快打旋风",
+    "file": "arcade/ffight.zip",
+    "driver": "ffight.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/ffight-cover.png",
+    "preview": "arcade/ffight-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Final Fight",
+      "快打旋风1",
+      "kuaidaxuanfeng",
+      "kdxf",
+      "街头快打",
+      "快打旋風",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "B7B461F0A69542CA3ACCD5E2591D45209BB20DA6"
+  },
+  {
+    "system": "arcade",
+    "title": "街头霸王Ⅱ",
+    "file": "arcade/sf2.zip",
+    "driver": "sf2.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/sf2-cover.png",
+    "preview": "arcade/sf2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Street Fighter II",
+      "街头霸王2",
+      "街霸2",
+      "jietoubawang2",
+      "jtbw2",
+      "街霸Ⅱ",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "A19293160623F319C19B7DCECDF50516BBEE8B9F"
+  },
+  {
+    "system": "arcade",
+    "title": "奇迹三合一",
+    "file": "arcade/3wonders.zip",
+    "driver": "3wonders.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/3wonders-cover.png",
+    "preview": "arcade/3wonders-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Three Wonders",
+      "3 Wonders",
+      "奇迹三世界",
+      "qijisanheyi",
+      "qjshy",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "5311BB3E90FE1F3C4AFD0B4ED04AED1E51121372"
+  },
+  {
+    "system": "arcade",
+    "title": "出击飞龙",
+    "file": "arcade/strider.zip",
+    "driver": "strider.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/strider-cover.png",
+    "preview": "arcade/strider-play.png",
+    "genre": "动作",
+    "players": 1,
+    "version": "街机原版",
+    "names": [
+      "Strider",
+      "chujifeilong",
+      "cjfl",
+      "飞龙",
+      "忍者飞龙",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "7A084F03DF273F73E23CC6451C82249244F0C273"
+  },
+  {
+    "system": "arcade",
+    "title": "1941 · 反击战",
+    "file": "arcade/1941.zip",
+    "driver": "1941.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/1941-cover.png",
+    "preview": "arcade/1941-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "1941 Counter Attack",
+      "1941反击战",
+      "反击战",
+      "fanjizhan",
+      "fjz",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "936E8BEB89CA98F1B0CC471A6DBE5243E28F1F44"
+  },
+  {
+    "system": "arcade",
+    "title": "战区 88",
+    "file": "arcade/unsquad.zip",
+    "driver": "unsquad.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/unsquad-cover.png",
+    "preview": "arcade/unsquad-play.png",
+    "genre": "射击",
+    "players": 1,
+    "version": "街机原版",
+    "names": [
+      "U.N. Squadron",
+      "Area 88",
+      "战区88",
+      "战区八八",
+      "zhanqu88",
+      "zq88",
+      "美国海军",
+      "Area88",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "72779254F201ABD88C9609F4ED0CAE2F4D7E07FF"
+  },
+  {
+    "system": "arcade",
+    "title": "双子奇缘",
+    "file": "arcade/mtwins.zip",
+    "driver": "mtwins.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/mtwins-cover.png",
+    "preview": "arcade/mtwins-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Mega Twins",
+      "Chiki Chiki Boys",
+      "双子奇缘街机",
+      "shuangziqiyuan",
+      "szqy",
+      "水火双雄",
+      "奇迹小子",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "05E9346FEF969F896CE50D65AC57FA5EB1042F96"
+  },
+  {
+    "system": "arcade",
+    "title": "战场之狼Ⅱ",
+    "file": "arcade/mercs.zip",
+    "driver": "mercs.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/mercs-cover.png",
+    "preview": "arcade/mercs-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Mercs",
+      "战场之狼2",
+      "战场之狼二代",
+      "zhanchangzhilang2",
+      "zczl2",
+      "街机新收录",
+      "20261223",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "CBC72E46E93660D988529B5EBEE85BE9177C9A58"
+  },
+  {
+    "system": "arcade",
+    "title": "坏小子对龙忍",
+    "file": "arcade/baddudes.zip",
+    "driver": "baddudes.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/baddudes-cover.png",
+    "preview": "arcade/baddudes-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Bad Dudes vs. Dragonninja",
+      "坏小子对龙忍",
+      "baddudes",
+      "Data East",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "AF86E9AB04EB86438C288BFEA6BF12269A8F21B0"
+  },
+  {
+    "system": "arcade",
+    "title": "汉堡时代",
+    "file": "arcade/btime2.zip",
+    "driver": "btime2.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/btime2-cover.png",
+    "preview": "arcade/btime2-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Burger Time",
+      "btime2",
+      "Data East",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "20A343E4C05D360F488E933314D0B2D0ADC9E16F"
+  },
+  {
+    "system": "arcade",
+    "title": "功夫小子",
+    "file": "arcade/kungfum.zip",
+    "driver": "kungfum.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/kungfum-cover.png",
+    "preview": "arcade/kungfum-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Kung-Fu Master",
+      "成龙踢馆",
+      "kungfum",
+      "Irem",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "BA19DA35BB1DB491761924161751A17CB7B6FF0B"
+  },
+  {
+    "system": "arcade",
+    "title": "传说之翼",
+    "file": "arcade/lwings.zip",
+    "driver": "lwings.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/lwings-cover.png",
+    "preview": "arcade/lwings-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Legendary Wings",
+      "神鹰一号",
+      "lwings",
+      "卡普空",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "75124AEF4F5F010397E5E0F3228D46ABB4D523AD"
+  },
+  {
+    "system": "arcade",
+    "title": "超级浮游要塞",
+    "file": "arcade/savgbees.zip",
+    "driver": "savgbees.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/savgbees-cover.png",
+    "preview": "arcade/savgbees-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Exed Exes",
+      "Savage Bees",
+      "savgbees",
+      "卡普空",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "D4D4D74EBC609691153E42E628F0A30F55F7D201"
+  },
+  {
+    "system": "arcade",
+    "title": "Z 区",
+    "file": "arcade/sectionz.zip",
+    "driver": "sectionz.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/sectionz-cover.png",
+    "preview": "arcade/sectionz-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Section Z",
+      "Z战区",
+      "sectionz",
+      "卡普空",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-arcade"
+    ],
+    "digest": "89BEC5D4C96F858E9B7E5F63E6B4CFF8900E6D8E"
+  },
+  {
+    "system": "arcade",
+    "title": "超级棒球 2020",
+    "file": "arcade/2020bb.zip",
+    "driver": "2020bb.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/2020bb-cover.png",
+    "preview": "arcade/2020bb-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "2020 Super Baseball",
+      "2020bb",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "BC5CAC4D6D7FD4623EF0D9EAFC9F8D0C789B9749"
+  },
+  {
+    "system": "arcade",
+    "title": "战机 ASO II",
+    "file": "arcade/alpham2.zip",
+    "driver": "alpham2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/alpham2-cover.png",
+    "preview": "arcade/alpham2-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Alpha Mission II / ASO II - Last Guardian",
+      "装甲战机2",
+      "alpham2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "90B1D2F066AB3D46BDAEB3EBCCB2FE6FF5571B7F"
+  },
+  {
+    "system": "arcade",
+    "title": "龙虎之拳",
+    "file": "arcade/aof.zip",
+    "driver": "aof.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/aof-cover.png",
+    "preview": "arcade/aof-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Art of Fighting / Ryuuko no Ken",
+      "龙虎拳",
+      "aof",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "1A168BF18DAA79FAC7E6B4DEB5FEAE7F572D0541"
+  },
+  {
+    "system": "arcade",
+    "title": "龙虎之拳 2",
+    "file": "arcade/aof2.zip",
+    "driver": "aof2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/aof2-cover.png",
+    "preview": "arcade/aof2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Art of Fighting 2 / Ryuuko no Ken 2",
+      "龙虎拳2",
+      "aof2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "565D1E93ECA327984B809ED8E5BAB7C495C4AE50"
+  },
+  {
+    "system": "arcade",
+    "title": "龙虎之拳外传",
+    "file": "arcade/aof3.zip",
+    "driver": "aof3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/aof3-cover.png",
+    "preview": "arcade/aof3-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Art of Fighting 3 - The Path of the Warrior / Art of Fighting - Ryuuko no Ken Gaiden",
+      "龙虎之拳3",
+      "aof3",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "8458CA66AC55F1F14394F07802D005388296D7C2"
+  },
+  {
+    "system": "arcade",
+    "title": "棒球明星 2",
+    "file": "arcade/bstars2.zip",
+    "driver": "bstars2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/bstars2-cover.png",
+    "preview": "arcade/bstars2-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Baseball Stars 2",
+      "bstars2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "2C48C060606714A22E4D3127F9811AC6CA97F135"
+  },
+  {
+    "system": "arcade",
+    "title": "燃烧战斗",
+    "file": "arcade/burningf.zip",
+    "driver": "burningf.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/burningf-cover.png",
+    "preview": "arcade/burningf-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Burning Fight",
+      "燃烧格斗",
+      "burningf",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "A429DBCEABF1B1B79A76AFD159B61F3F2C5B17C3"
+  },
+  {
+    "system": "arcade",
+    "title": "双截龙 · 格斗版",
+    "file": "arcade/doubledr.zip",
+    "driver": "doubledr.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/doubledr-cover.png",
+    "preview": "arcade/doubledr-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Double Dragon",
+      "doubledr",
+      "Technōs",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "26C1B5E69D058D96D3CA78310CB90F48DF9133F1"
+  },
+  {
+    "system": "arcade",
+    "title": "饿狼传说 特别版",
+    "file": "arcade/fatfursp.zip",
+    "driver": "fatfursp.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/fatfursp-cover.png",
+    "preview": "arcade/fatfursp-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Fatal Fury Special / Garou Densetsu Special",
+      "fatfursp",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "5937ACA6A04B5A1FC96D8D3FD902E021964A74CF"
+  },
+  {
+    "system": "arcade",
+    "title": "饿狼传说",
+    "file": "arcade/fatfury1.zip",
+    "driver": "fatfury1.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/fatfury1-cover.png",
+    "preview": "arcade/fatfury1-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Fatal Fury - King of Fighters / Garou Densetsu - Shukumei no Tatakai",
+      "饿狼传说1",
+      "fatfury1",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "5FA6F74B7D313ECEECF1DD0AF5AD05987F7E42C3"
+  },
+  {
+    "system": "arcade",
+    "title": "饿狼传说 3",
+    "file": "arcade/fatfury3.zip",
+    "driver": "fatfury3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/fatfury3-cover.png",
+    "preview": "arcade/fatfury3-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Fatal Fury 3 - Road to the Final Victory / Garou Densetsu 3 - Haruka-naru Tatakai",
+      "fatfury3",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "336566AF75E2C4D66E53B7850EC661B0711B0F3E"
+  },
+  {
+    "system": "arcade",
+    "title": "饿狼传说 · 狼之印记",
+    "file": "arcade/garou.zip",
+    "driver": "garou.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/garou-cover.png",
+    "preview": "arcade/garou-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Garou - Mark of the Wolves",
+      "饿狼",
+      "狼之烙印",
+      "garou",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "8D05D98BF273099FB044CD930248CDC21B10E854"
+  },
+  {
+    "system": "arcade",
+    "title": "幽灵飞行员",
+    "file": "arcade/gpilots.zip",
+    "driver": "gpilots.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/gpilots-cover.png",
+    "preview": "arcade/gpilots-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Ghost Pilots",
+      "gpilots",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "25F799B1B5B8E371C0D84EC25CE234EF6716BCEC"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 2003",
+    "file": "arcade/kof2003.zip",
+    "driver": "kof2003.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof2003-cover.png",
+    "preview": "arcade/kof2003-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters 2003",
+      "拳皇03",
+      "拳皇2003",
+      "拳王2003",
+      "格斗之王2003",
+      "格鬥天王2003",
+      "kof2003",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "E896FA5A158053C308C9315ACB8BC3EB8923D3E8"
+  },
+  {
+    "system": "arcade",
+    "title": "风云超级双打",
+    "file": "arcade/kizuna.zip",
+    "driver": "kizuna.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kizuna-cover.png",
+    "preview": "arcade/kizuna-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Kizuna Encounter - Super Tag Battle / Fu'un Super Tag Battle",
+      "风云默示录2",
+      "kizuna",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "0AD4B935711AB49476EFB0582CB129EDFEFD93A7"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 94",
+    "file": "arcade/kof94.zip",
+    "driver": "kof94.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof94-cover.png",
+    "preview": "arcade/kof94-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '94",
+      "格斗之王94",
+      "拳皇1994",
+      "拳王94",
+      "格鬥天王94",
+      "kof94",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "46DC8E168D20E6807943D43C59071DFC465B9089"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 95",
+    "file": "arcade/kof95.zip",
+    "driver": "kof95.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof95-cover.png",
+    "preview": "arcade/kof95-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '95",
+      "格斗之王95",
+      "拳皇1995",
+      "拳王95",
+      "格鬥天王95",
+      "kof95",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "0E59BB08494F982A8B2AE485EDC4131A17B2C605"
+  },
+  {
+    "system": "arcade",
+    "title": "拳皇 96",
+    "file": "arcade/kof96.zip",
+    "driver": "kof96.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/kof96-cover.png",
+    "preview": "arcade/kof96-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "The King of Fighters '96",
+      "格斗之王96",
+      "拳皇1996",
+      "拳王96",
+      "格鬥天王96",
+      "kof96",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "7066BC6776F23FE24FE07662B892B091DE2173A9"
+  },
+  {
+    "system": "arcade",
+    "title": "月华剑士",
+    "file": "arcade/lastblad.zip",
+    "driver": "lastblad.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/lastblad-cover.png",
+    "preview": "arcade/lastblad-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Last Blade / Bakumatsu Roman - Gekka no Kenshi, The",
+      "月华剑士1",
+      "月華劍士",
+      "lastblad",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "790CECDCF76A72593CB1E26849DF633142AFBAED"
+  },
+  {
+    "system": "arcade",
+    "title": "月华剑士 2",
+    "file": "arcade/lastbld2.zip",
+    "driver": "lastbld2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/lastbld2-cover.png",
+    "preview": "arcade/lastbld2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Last Blade 2 / Bakumatsu Roman - Dai Ni Maku Gekka no Kenshi, The",
+      "月華劍士",
+      "lastbld2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "F6EFEB91FE2DE6C7A2ABC48F13A609560526571A"
+  },
+  {
+    "system": "arcade",
+    "title": "最后防线",
+    "file": "arcade/lresort.zip",
+    "driver": "lresort.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/lresort-cover.png",
+    "preview": "arcade/lresort-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Last Resort",
+      "最后的堡垒",
+      "lresort",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "F758E45B09354D175660F3257FDF0E1B05A13D73"
+  },
+  {
+    "system": "arcade",
+    "title": "魔法水滴 2",
+    "file": "arcade/magdrop2.zip",
+    "driver": "magdrop2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/magdrop2-cover.png",
+    "preview": "arcade/magdrop2-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Magical Drop II",
+      "magdrop2",
+      "Data East",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "8D3760D670BC24EE269B232EF796E9DBFAB53696"
+  },
+  {
+    "system": "arcade",
+    "title": "魔法水滴 3",
+    "file": "arcade/magdrop3.zip",
+    "driver": "magdrop3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/magdrop3-cover.png",
+    "preview": "arcade/magdrop3-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Magical Drop III",
+      "magdrop3",
+      "Data East",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "22F208901B8414A5413A845018DC6AB8E517E464"
+  },
+  {
+    "system": "arcade",
+    "title": "魔法领主",
+    "file": "arcade/maglord.zip",
+    "driver": "maglord.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/maglord-cover.png",
+    "preview": "arcade/maglord-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Magician Lord",
+      "maglord",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "E9F8FF30E5126256AC05240349A5E476835D8290"
+  },
+  {
+    "system": "arcade",
+    "title": "变异国度",
+    "file": "arcade/mutnat.zip",
+    "driver": "mutnat.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/mutnat-cover.png",
+    "preview": "arcade/mutnat-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Mutation Nation",
+      "变身忍者",
+      "mutnat",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "5DC95395FA1C38A4F090E1EF875BAE2988342502"
+  },
+  {
+    "system": "arcade",
+    "title": "越战 1975",
+    "file": "arcade/nam1975.zip",
+    "driver": "nam1975.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/nam1975-cover.png",
+    "preview": "arcade/nam1975-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "NAM-1975",
+      "nam1975",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "A8C40D826EA7D387CF90E316E4BA3358699D9564"
+  },
+  {
+    "system": "arcade",
+    "title": "忍者大师",
+    "file": "arcade/ninjamas.zip",
+    "driver": "ninjamas.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/ninjamas-cover.png",
+    "preview": "arcade/ninjamas-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Ninja Master's - Haoh-ninpo-cho",
+      "ninjamas",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "2250EAA7FE5048BF914F602101924CFC66EB6C1D"
+  },
+  {
+    "system": "arcade",
+    "title": "益智泡泡龙 2",
+    "file": "arcade/pbobbl2n.zip",
+    "driver": "pbobbl2n.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/pbobbl2n-cover.png",
+    "preview": "arcade/pbobbl2n-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Puzzle Bobble 2",
+      "pbobbl2n",
+      "太东",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "73EF3CCCDA8E317B6AC179B511D2FAAFA4710BCC"
+  },
+  {
+    "system": "arcade",
+    "title": "益智泡泡龙",
+    "file": "arcade/pbobblen.zip",
+    "driver": "pbobblen.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/pbobblen-cover.png",
+    "preview": "arcade/pbobblen-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Puzzle Bobble",
+      "泡泡龙",
+      "泡泡龙消除",
+      "pbobblen",
+      "太东",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "C55C44FFB1EE3165235A1B568A5918245509F31C"
+  },
+  {
+    "system": "arcade",
+    "title": "真饿狼传说",
+    "file": "arcade/rbff1.zip",
+    "driver": "rbff1.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/rbff1-cover.png",
+    "preview": "arcade/rbff1-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Real Bout Fatal Fury / Real Bout Garou Densetsu",
+      "rbff1",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "61DEA78FECC71F71D13842EDB21506CB6A6A1FF9"
+  },
+  {
+    "system": "arcade",
+    "title": "真饿狼传说 2",
+    "file": "arcade/rbff2.zip",
+    "driver": "rbff2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/rbff2-cover.png",
+    "preview": "arcade/rbff2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Real Bout Fatal Fury 2 - The Newcomers / Real Bout Garou Densetsu 2 - The Newcomers",
+      "rbff2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "506185730F73B4718598CE9FF69F844051105789"
+  },
+  {
+    "system": "arcade",
+    "title": "真饿狼传说 特别版",
+    "file": "arcade/rbffspec.zip",
+    "driver": "rbffspec.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/rbffspec-cover.png",
+    "preview": "arcade/rbffspec-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Real Bout Fatal Fury Special / Real Bout Garou Densetsu Special",
+      "rbffspec",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "1E0479254090F31846EAB70EAD669BED10E925AA"
+  },
+  {
+    "system": "arcade",
+    "title": "机械战警军团",
+    "file": "arcade/roboarmy.zip",
+    "driver": "roboarmy.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/roboarmy-cover.png",
+    "preview": "arcade/roboarmy-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Robo Army",
+      "机器军团",
+      "roboarmy",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "DB6BAF11801EF785EC3EAF7F6AF200172F86A6AA"
+  },
+  {
+    "system": "arcade",
+    "title": "打击者 1945 Plus",
+    "file": "arcade/s1945p.zip",
+    "driver": "s1945p.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/s1945p-cover.png",
+    "preview": "arcade/s1945p-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Strikers 1945 Plus",
+      "彩京1945加强版",
+      "s1945p",
+      "彩京",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "6E4F4CD12DEB5EC6B7196016D3B0BA2267560685"
+  },
+  {
+    "system": "arcade",
+    "title": "侍魂零特别版",
+    "file": "arcade/samsh5sp.zip",
+    "driver": "samsh5sp.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsh5sp-cover.png",
+    "preview": "arcade/samsh5sp-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown V Special",
+      "侍魂5特别版",
+      "samsh5sp",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "F561B7F92D847D9A65B5D065AD03AAD6AA231E2B"
+  },
+  {
+    "system": "arcade",
+    "title": "侍魂",
+    "file": "arcade/samsho.zip",
+    "driver": "samsho.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsho-cover.png",
+    "preview": "arcade/samsho-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown / Samurai Spirits",
+      "侍魂1",
+      "武士魂",
+      "samsho",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "63F9864700B37B6E473E484B8D8866975E773571"
+  },
+  {
+    "system": "arcade",
+    "title": "真侍魂 · 霸王丸地狱变",
+    "file": "arcade/samsho2.zip",
+    "driver": "samsho2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsho2-cover.png",
+    "preview": "arcade/samsho2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown II / Shin Samurai Spirits - Haohmaru jigokuhen",
+      "侍魂2",
+      "samsho2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "1CBBFB71D6689DFE671C00E9EC5A79794FB0BC48"
+  },
+  {
+    "system": "arcade",
+    "title": "侍魂 3 · 斩红郎无双剑",
+    "file": "arcade/samsho3.zip",
+    "driver": "samsho3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsho3-cover.png",
+    "preview": "arcade/samsho3-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown III / Samurai Spirits - Zankurou Musouken",
+      "侍魂三",
+      "samsho3",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "A00229818720F75D73D89D8C26FC1D78CE2A4F2E"
+  },
+  {
+    "system": "arcade",
+    "title": "侍魂 4 · 天草降临",
+    "file": "arcade/samsho4.zip",
+    "driver": "samsho4.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsho4-cover.png",
+    "preview": "arcade/samsho4-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown IV - Amakusa's Revenge / Samurai Spirits - Amakusa Kourin",
+      "侍魂四",
+      "samsho4",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "6F42211097DC88BE8758FBA356B20BB98A848663"
+  },
+  {
+    "system": "arcade",
+    "title": "侍魂零",
+    "file": "arcade/samsho5.zip",
+    "driver": "samsho5.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/samsho5-cover.png",
+    "preview": "arcade/samsho5-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Samurai Shodown V",
+      "侍魂5",
+      "samsho5",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "6F5290A6C17647D9B52A2911A4B466E15417C9B5"
+  },
+  {
+    "system": "arcade",
+    "title": "风云默示录",
+    "file": "arcade/savagere.zip",
+    "driver": "savagere.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/savagere-cover.png",
+    "preview": "arcade/savagere-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Savage Reign / Fu'un Mokushiroku - kakutou sousei",
+      "savagere",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "95991455B7E1AB75B7172FB31BA22896ED1BEB87"
+  },
+  {
+    "system": "arcade",
+    "title": "战国传承",
+    "file": "arcade/sengoku.zip",
+    "driver": "sengoku.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/sengoku-cover.png",
+    "preview": "arcade/sengoku-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Sengoku / Sengoku Denshou",
+      "sengoku",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "652C7AE86FCF324A4F29E02548D71C0014B5031C"
+  },
+  {
+    "system": "arcade",
+    "title": "战国传承 2",
+    "file": "arcade/sengoku2.zip",
+    "driver": "sengoku2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/sengoku2-cover.png",
+    "preview": "arcade/sengoku2-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Sengoku 2 / Sengoku Denshou 2",
+      "sengoku2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "F2CF27CBEEDE2222BA5B9FF6818FDD31E797347D"
+  },
+  {
+    "system": "arcade",
+    "title": "突击奇兵 2",
+    "file": "arcade/shocktr2.zip",
+    "driver": "shocktr2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/shocktr2-cover.png",
+    "preview": "arcade/shocktr2-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Shock Troopers - 2nd Squad",
+      "震撼突击队2",
+      "shocktr2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "A482D5A67C559E50A93D12C6E6FA0D6796C71685"
+  },
+  {
+    "system": "arcade",
+    "title": "得点王",
+    "file": "arcade/ssideki.zip",
+    "driver": "ssideki.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/ssideki-cover.png",
+    "preview": "arcade/ssideki-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Super Sidekicks / Tokuten Ou",
+      "超级足球",
+      "ssideki",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "42B4BA36F7A2BF1F99F3776C3F6003648A82D9F5"
+  },
+  {
+    "system": "arcade",
+    "title": "得点王 2",
+    "file": "arcade/ssideki2.zip",
+    "driver": "ssideki2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/ssideki2-cover.png",
+    "preview": "arcade/ssideki2-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Super Sidekicks 2 - The World Championship / Tokuten Ou 2 - Real Fight Football",
+      "ssideki2",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "AD9BFF70A636677EF669FB07B9DAA48191E28F05"
+  },
+  {
+    "system": "arcade",
+    "title": "得点王 3",
+    "file": "arcade/ssideki3.zip",
+    "driver": "ssideki3.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/ssideki3-cover.png",
+    "preview": "arcade/ssideki3-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Super Sidekicks 3 - The Next Glory / Tokuten Ou 3 - eikoue no michi",
+      "ssideki3",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "FE1E16258FF822A36EC1AA7422B4B2730097957A"
+  },
+  {
+    "system": "arcade",
+    "title": "得点王 4",
+    "file": "arcade/ssideki4.zip",
+    "driver": "ssideki4.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/ssideki4-cover.png",
+    "preview": "arcade/ssideki4-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Ultimate 11 - The SNK Football Championship / Tokuten Ou - Honoo no Libero, The",
+      "ssideki4",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "34EEF51A9CBE0ADDB4F342FD871C101EB69D50A3"
+  },
+  {
+    "system": "arcade",
+    "title": "SNK 对卡普空 · 混沌",
+    "file": "arcade/svc.zip",
+    "driver": "svc.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/svc-cover.png",
+    "preview": "arcade/svc-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "SvC Chaos - SNK vs Capcom",
+      "拳皇对街霸",
+      "SVC Chaos",
+      "svc",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "7D0E928EA894D07A3EA3D9F8BE4E00D571A92C13"
+  },
+  {
+    "system": "arcade",
+    "title": "顶尖猎人",
+    "file": "arcade/tophuntr.zip",
+    "driver": "tophuntr.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/tophuntr-cover.png",
+    "preview": "arcade/tophuntr-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Top Hunter - Roddy and Cathy",
+      "tophuntr",
+      "SNK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "E16C48EB74E8C9B7EEDBE642B0602F5435568E1A"
+  },
+  {
+    "system": "arcade",
+    "title": "闪亮之星",
+    "file": "arcade/twinspri.zip",
+    "driver": "twinspri.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/twinspri-cover.png",
+    "preview": "arcade/twinspri-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Twinkle Star Sprites",
+      "twinspri",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "10C3E8827D19B9F8AC1A1199EE87F70357127BAA"
+  },
+  {
+    "system": "arcade",
+    "title": "世界英雄",
+    "file": "arcade/wh1.zip",
+    "driver": "wh1.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/wh1-cover.png",
+    "preview": "arcade/wh1-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "World Heroes",
+      "wh1",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "03586DD184EA519A12752D6753F3751D3D9BAE19"
+  },
+  {
+    "system": "arcade",
+    "title": "世界英雄 2",
+    "file": "arcade/wh2.zip",
+    "driver": "wh2.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/wh2-cover.png",
+    "preview": "arcade/wh2-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "World Heroes 2",
+      "wh2",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "86D21D8850297CE6CB951C924FED127575367AC0"
+  },
+  {
+    "system": "arcade",
+    "title": "世界英雄 完美版",
+    "file": "arcade/whp.zip",
+    "driver": "whp.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/whp-cover.png",
+    "preview": "arcade/whp-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "World Heroes Perfect",
+      "whp",
+      "ADK",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "80D4B25642B2C287B10DA53EE84DDDE578B2AA9F"
+  },
+  {
+    "system": "arcade",
+    "title": "飞盘大战",
+    "file": "arcade/wjammers.zip",
+    "driver": "wjammers.zip",
+    "fbneo": true,
+    "dependencies": {
+      "arcade/neogeo.zip": "A36B71E008B72DBC02B8562DD983C8413682C466"
+    },
+    "cover": "arcade/wjammers-cover.png",
+    "preview": "arcade/wjammers-play.png",
+    "genre": "体育",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Windjammers / Flying Power Disc",
+      "风之飞盘",
+      "wjammers",
+      "Data East",
+      "街机大扩充",
+      "GitHub marlon-santana/roms-retro-neogeo"
+    ],
+    "digest": "A8C777D34082282F04571F9238390CFE47F5EEA9"
+  },
+  {
+    "system": "arcade",
+    "title": "美国海军 · 航空母舰",
+    "file": "arcade/cawing.zip",
+    "driver": "cawing.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/cawing-cover.png",
+    "preview": "arcade/cawing-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Carrier Air Wing",
+      "战区88二代",
+      "航母舰载机",
+      "cawing",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "F9DCF8E6B8BFF324BB2360EF4EA0EF63650E0DA7"
+  },
+  {
+    "system": "arcade",
+    "title": "摔角霸王",
+    "file": "arcade/slammast.zip",
+    "driver": "slammast.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/slammast-cover.png",
+    "preview": "arcade/slammast-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Saturday Night Slam Masters",
+      "摔跤霸王",
+      "摔角大师",
+      "slammast",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "70BAB0088EE1F13A13CCA337A1F108FF87B945F5"
+  },
+  {
+    "system": "arcade",
+    "title": "洛克人 · 威力之战",
+    "file": "arcade/megaman.zip",
+    "driver": "megaman.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/megaman-cover.png",
+    "preview": "arcade/megaman-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Mega Man - The Power Battle",
+      "洛克人1",
+      "Rockman",
+      "megaman",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "32C8CDDE862A7623B26FD84E562A84575934A113"
+  },
+  {
+    "system": "arcade",
+    "title": "魔法剑",
+    "file": "arcade/msword.zip",
+    "driver": "msword.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/msword-cover.png",
+    "preview": "arcade/msword-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Magic Sword - Heroic Fantasy",
+      "魔剑",
+      "msword",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "DAB80DBC669EFD19996B989DACE85D2ACCE7DFBE"
+  },
+  {
+    "system": "arcade",
+    "title": "梦幻冒险",
+    "file": "arcade/nemo.zip",
+    "driver": "nemo.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/nemo-cover.png",
+    "preview": "arcade/nemo-play.png",
+    "genre": "动作",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Nemo",
+      "小尼莫",
+      "梦幻勇士",
+      "nemo",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "6990BB50109F8313A70C6D019CE56B3DF8EC992D"
+  },
+  {
+    "system": "arcade",
+    "title": "彩色方块 Pnickies",
+    "file": "arcade/pnickj.zip",
+    "driver": "pnickj.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/pnickj-cover.png",
+    "preview": "arcade/pnickj-play.png",
+    "genre": "益智",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Pnickies",
+      "拼图方块",
+      "pnickj",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "CC94013EA594302628A88D337F1C2282BD14BCD3"
+  },
+  {
+    "system": "arcade",
+    "title": "街头霸王Ⅱ · 冠军版",
+    "file": "arcade/sf2ce.zip",
+    "driver": "sf2ce.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/sf2ce-cover.png",
+    "preview": "arcade/sf2ce-play.png",
+    "genre": "格斗",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Street Fighter II' - Champion Edition",
+      "街霸2",
+      "街霸冠军版",
+      "街头霸王2",
+      "四大天王",
+      "sf2ce",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "B60D0A60BBFAB471195C58D1C576BBA88F0D7B14"
+  },
+  {
+    "system": "arcade",
+    "title": "威虎战机",
+    "file": "arcade/varth.zip",
+    "driver": "varth.zip",
+    "fbneo": true,
+    "dependencies": {},
+    "cover": "arcade/varth-cover.png",
+    "preview": "arcade/varth-play.png",
+    "genre": "射击",
+    "players": 2,
+    "version": "街机原版",
+    "names": [
+      "Varth - Operation Thunderstorm",
+      "威虎战机雷暴行动",
+      "varth",
+      "卡普空",
+      "街机大扩充",
+      "GitHub while-coder/arcade-roms"
+    ],
+    "digest": "7E6307D9C6DA4AD63B33D1552F1D35AC40AF62E3"
   }
 ]
